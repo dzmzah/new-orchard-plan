@@ -164,7 +164,23 @@ const dmy=s=>new Date(s).toLocaleDateString('pl-PL',{day:'numeric',month:'2-digi
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ly=s=>(+s.slice(0,4)-1)+s.slice(4);
 const zm=(a,b,odwr)=>{if(a==null||b==null||!b)return '';const p=Math.round((a/b-1)*100);const kol=odwr==='n'?'var(--cichy)':((odwr?p<=0:p>=0)?'var(--zielen)':'var(--zm)');return `<span class="zmn" style="color:${kol};font-weight:600">${p>=0?'+':''}${p} %</span>`};
+function kanalSrc(o){ // 1.12: pole Source z karty zamówienia Shopify
+  if(o.mp) return ['Marketplace: '+o.mp,'dir'];
+  const [s0,m0]=(o.src||'').split('|').map(x=>x.trim().toLowerCase());if(!s0)return null;
+  if(s0==='klaviyo'||s0==='shopify_email'||m0==='email') return ['Mail (kampania)','mail'];
+  if(s0==='meta'||m0==='paid_social') return ['Reklama Meta','meta'];
+  if(/gclid|cpc/.test(m0||'')||(s0==='google'&&m0!=='referral')) return ['Google Ads','dir'];
+  if(s0.includes('google')) return ['Google','dir'];
+  if(/chatgpt|openai|perplexity|gemini|copilot/.test(s0)) return ['ChatGPT / AI','dir'];
+  if(/yahoo|bing|ecosia|duckduckgo|qwant/.test(s0)) return ['Inne wyszukiwarki','dir'];
+  if(s0.includes('igshopping')) return ['Instagram Shopping','ig'];
+  if(/instagram|facebook/.test(s0)) return ['Instagram','ig'];
+  if(s0.includes('pinterest')) return ['Pinterest','ig'];
+  if(s0==='direct') return null;
+  return ['Inne strony: '+s0.replace(/^www./,''),'dir'];
+}
 function kanal0(o){
+  const ks=kanalSrc(o); if(ks) return ks;
   const k=(o.kody||[]).join(' ').toUpperCase(), s=(o.zrodlo||'').toLowerCase(), us=(o.utm_source||'').toLowerCase(), uc=(o.utm_campaign||'').toLowerCase();
   if(k.includes('BIRTHDAY40')) return ['Mail early access (kod)','mail'];
   if(k.includes('WELCOME')) return ['Mail powitalny (kod)','mail'];
@@ -175,7 +191,7 @@ function kanal0(o){
   if(us==='pinterest') return ['Pinterest','ig'];
   if(s.includes('google')) return ['Google','dir'];
   if(s==='direct') return ['Wejście bezpośrednie','dir'];
-  return ['Nieznane','nz'];
+  return [o.ankieta?'Nieznane (ankieta: '+o.ankieta+')':'Nieznane','nz'];
 }
 function zrodla(o){const a=[];if(o.klaviyo)a.push([o.klaviyo,'mail']);const b=kanal0(o);if(!a.length||b[1]==='meta'||b[1]==='ig')a.push(b);return a}
 function kanal(o){return zrodla(o)[0]}

@@ -8,13 +8,16 @@ const out = { aktualizacja: new Date().toISOString(), start: START, zamowienia: 
 
 // Shopify
 const tok = (await (await fetch('https://theneworchard.myshopify.com/admin/oauth/access_token', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ client_id: env('SHOPIFY_ID'), client_secret: env('SHOPIFY_SECRET'), grant_type: 'client_credentials' }) })).json()).access_token;
-const q = `{ orders(first:100, after:AFTER, query:"created_at:>=${START}", sortKey:CREATED_AT) { pageInfo{hasNextPage endCursor}  nodes { legacyResourceId name createdAt cancelledAt displayFinancialStatus discountCodes totalPriceSet{shopMoney{amount currencyCode}} totalRefundedSet{shopMoney{amount}} shippingAddress{countryCodeV2} lineItems(first:15){nodes{title quantity}} customerJourneySummary{firstVisit{source utmParameters{source medium campaign}} lastVisit{source utmParameters{source medium campaign}}} } } }`;
+const q = `{ orders(first:100, after:AFTER, query:"created_at:>=${START}", sortKey:CREATED_AT) { pageInfo{hasNextPage endCursor}  nodes { legacyResourceId name createdAt cancelledAt displayFinancialStatus discountCodes totalPriceSet{shopMoney{amount currencyCode}} totalRefundedSet{shopMoney{amount}} shippingAddress{countryCodeV2} lineItems(first:15){nodes{title quantity}} tags note customAttributes{key value} customerJourneySummary{firstVisit{source utmParameters{source medium campaign}} lastVisit{source utmParameters{source medium campaign}}} } } }`;
 const nodes = []; let AFTER = null; // 30.11: paginacja, wcześniej tylko pierwsze 100 zamówień
 do { const sj = await (await fetch('https://theneworchard.myshopify.com/admin/api/2025-07/graphql.json', { method: 'POST', headers: { 'content-type': 'application/json', 'X-Shopify-Access-Token': tok }, body: JSON.stringify({ query: q.replace('AFTER', AFTER ? JSON.stringify(AFTER) : 'null') }) })).json(); nodes.push(...sj.data.orders.nodes); AFTER = sj.data.orders.pageInfo.hasNextPage ? sj.data.orders.pageInfo.endCursor : null; } while (AFTER);
 for (const o of nodes) {
   const lv = o.customerJourneySummary?.lastVisit || {}, u = lv.utmParameters || {};
   out.zamowienia.push({ id: o.legacyResourceId, nr: o.name, data: o.createdAt, kwota: +o.totalPriceSet.shopMoney.amount, zwrot: +(o.totalRefundedSet?.shopMoney?.amount || 0), anulowane: !!o.cancelledAt, kraj: o.shippingAddress?.countryCodeV2 || '', kody: o.discountCodes,
-    towary: o.lineItems.nodes.map(l => (l.quantity > 1 ? l.quantity + '× ' : '') + l.title.replace(' (Unisex)', '').replace('Classic Vegan ', '')), zrodlo: lv.source || '', utm_source: u.source || '', utm_medium: u.medium || '', utm_campaign: u.campaign || '' });
+    towary: o.lineItems.nodes.map(l => (l.quantity > 1 ? l.quantity + '× ' : '') + l.title.replace(' (Unisex)', '').replace('Classic Vegan ', '')), zrodlo: lv.source || '', utm_source: u.source || '', utm_medium: u.medium || '', utm_campaign: u.campaign || '',
+    // 1.12 (Ania): źródło jak w karcie zamówienia (atrybut _source, działa bez cookies) + ankieta Zigpoll + marketplace
+    src: ((o.customAttributes || []).find(a => a.key === '_source' || a.key === '_zovu_zrodlo')?.value || ''), ankieta: ((o.customAttributes || []).find(a => /Zigpoll.*Attribution/.test(a.key))?.value || ''),
+    mp: /Avocadostore/i.test(o.tags.join(',')) ? 'Avocadostore' : /Faire/i.test(o.tags.join(',')) ? 'Faire' : /Wolf/i.test(o.tags.join(',')) ? 'Wolf & Badger' : /Immaculate/i.test(o.tags.join(',')) ? 'Immaculate Vegan' : /Shop Like You Give a Damn/i.test(o.note || '') ? 'Shop Like You Give a Damn' : '' });
 }
 
 // Okresy do wyboru + rok do roku (ShopifyQL — te same liczby co w raportach)
