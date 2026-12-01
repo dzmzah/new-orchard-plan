@@ -1,0 +1,180 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<title>New Orchard · raport Green Week 2026</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="../favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#2c4d23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--tlo:#f4f2ec;--karta:#fff;--tekst:#1c1b18;--cichy:#7b766c;--akcent:#3c5a46;--zielen:#2c4d23;--ramka:#e3dfd5;--jasny:#e8eee5;--rok:#c9c3b6;--zm:#b4552e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--tlo);color:var(--tekst);font:16px/1.55 'Figtree',-apple-system,'Segoe UI',Roboto,sans-serif}
+h1,h2,h3,.liczba,.zak,.marka{font-family:'Jost','Figtree',-apple-system,'Segoe UI',sans-serif}
+.belka{background:var(--zielen);color:#fff}
+.belkaW{max-width:980px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;gap:14px}
+.belka img{width:34px;height:30px;object-fit:contain}
+.marka{font-size:15px;letter-spacing:.22em;font-weight:500}
+.belkaPod{font-size:12px;color:rgba(255,255,255,.72);display:block;margin-top:3px;letter-spacing:.04em}
+.wroc{margin-left:auto;color:#fff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:6px 14px;white-space:nowrap}
+.wroc:hover{background:rgba(255,255,255,.12)}
+main{max-width:980px;margin:0 auto;padding:30px 22px 70px}
+.etyk{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cichy)}
+h1{font-size:clamp(28px,5vw,40px);font-weight:400;margin:6px 0 10px;letter-spacing:-.01em}
+.lead{font-size:18px;color:#3d3a34;max-width:720px;margin:0 0 30px}
+h2{font-size:24px;font-weight:400;margin:52px 0 6px}
+.pod{color:var(--cichy);margin:0 0 18px;font-size:15px}
+.karta{background:var(--karta);border:1px solid var(--ramka);border-radius:14px;padding:22px}
+.kafle{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kafel{background:var(--karta);border:1px solid var(--ramka);border-radius:14px;padding:18px 18px 16px}
+.kafel .liczba{font-size:32px;font-weight:500;color:var(--zielen);line-height:1.1}
+.kafel .co{font-size:14px;margin-top:6px}
+.kafel .male{font-size:13px;color:var(--cichy);margin-top:4px}
+.kafel.mocny{background:var(--zielen);border-color:var(--zielen);color:#fff}
+.kafel.mocny .liczba{color:#fff}.kafel.mocny .male{color:rgba(255,255,255,.75)}
+.rr{display:grid;grid-template-columns:1fr;gap:14px}
+.rrW{display:grid;grid-template-columns:190px 1fr;gap:6px 14px;align-items:center}
+.rrW .nz{font-size:14px}
+.pas{display:flex;align-items:center;gap:8px;font-size:13px}
+.pas i{display:block;height:14px;border-radius:7px}
+.pas.teraz i{background:var(--akcent)}.pas.rok i{background:var(--rok)}
+.pas b{font-weight:600}
+.legenda{display:flex;gap:18px;font-size:13px;color:var(--cichy);margin-top:14px;flex-wrap:wrap}
+.legenda span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--akcent)}
+.legenda span.r::before{background:var(--rok)}
+.wykres{width:100%;overflow-x:auto}
+.wykres svg{display:block;width:100%;min-width:520px;height:auto}
+.dni{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.dzien{background:var(--karta);border:1px solid var(--ramka);border-radius:14px;padding:16px 18px}
+.dzien h3{font-size:16px;font-weight:500;margin:0 0 8px;color:var(--zielen)}
+.dzien ul{margin:0;padding-left:18px;font-size:14.5px}.dzien li{margin:3px 0}
+.tab{width:100%;border-collapse:collapse;font-size:14.5px}
+.tab th{text-align:left;font-weight:500;color:var(--cichy);font-size:12.5px;letter-spacing:.04em;padding:8px 10px;border-bottom:1px solid var(--ramka)}
+.tab td{padding:10px;border-bottom:1px solid #efece5;vertical-align:top}
+.tab td.l{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tab tr:last-child td{border-bottom:0}
+.tabW{overflow-x:auto}
+.znaczek{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:10px;background:var(--jasny);color:var(--zielen);margin-left:6px;white-space:nowrap}
+.znaczek.dobry{background:var(--zielen);color:#fff}
+.siatka{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.post{background:var(--karta);border:1px solid var(--ramka);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.post img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#ddd}
+.post .opis{padding:10px 12px 12px;font-size:13px}
+.post .opis b{display:block;font-size:13.5px;margin-bottom:2px}
+.post .st{color:var(--cichy);font-size:12.5px;margin-top:4px}
+.post:hover{border-color:var(--akcent)}
+.uwaga{background:#fbf6ea;border:1px solid #eadfc4;border-radius:14px;padding:18px 20px;font-size:15px}
+.uwaga b{color:#7a5a1c}
+.prop{counter-reset:p;display:grid;gap:12px}
+.prop .karta{position:relative;padding-left:62px}
+.prop .karta::before{counter-increment:p;content:counter(p);position:absolute;left:20px;top:20px;width:28px;height:28px;border-radius:50%;background:var(--zielen);color:#fff;font:500 15px/28px 'Jost',sans-serif;text-align:center}
+.prop h3{margin:0 0 4px;font-size:17px;font-weight:500}
+.prop p{margin:0;font-size:15px;color:#3d3a34}
+.lista{display:grid;gap:8px}
+.lista a{display:flex;justify-content:space-between;gap:12px;background:var(--karta);border:1px solid var(--ramka);border-radius:12px;padding:12px 16px;text-decoration:none;color:inherit;font-size:15px}
+.lista a span{color:var(--cichy);font-size:13px}
+.zam{display:grid;gap:8px}
+.zw{display:grid;grid-template-columns:150px 1fr auto;gap:10px 16px;align-items:center;background:var(--karta);border:1px solid var(--ramka);border-radius:12px;padding:10px 14px}
+.zw .kto{font-size:13px;color:var(--cichy);line-height:1.35}.zw .kto b{display:block;color:var(--tekst);font-size:14px;font-weight:600}
+.zw .rz{display:flex;flex-wrap:wrap;gap:6px}
+.zw .rz span{display:inline-flex;align-items:center;gap:6px;background:#f7f5f0;border-radius:8px;padding:3px 8px 3px 3px;font-size:12.5px;line-height:1.2}
+.zw .rz img{width:34px;height:34px;border-radius:6px;object-fit:cover;background:#eee}
+.zw .kw{font:500 17px 'Jost',sans-serif;color:var(--zielen);white-space:nowrap;text-align:right}
+.zw .kw small{display:block;font:400 11.5px 'Figtree',sans-serif;color:var(--cichy)}
+@media (max-width:760px){.zw{grid-template-columns:1fr auto}.zw .rz{grid-column:1/-1;grid-row:2}}.stopka{margin-top:50px;font-size:13px;color:var(--cichy)}
+@media (max-width:760px){.kafle{grid-template-columns:repeat(2,1fr)}.siatka{grid-template-columns:repeat(2,1fr)}.rrW{grid-template-columns:1fr}.rrW .nz{margin-top:8px;font-weight:500}}
+@media (max-width:420px){main{padding:24px 16px 60px}.belkaW{padding:13px 16px}.kafel .liczba{font-size:26px}.prop .karta{padding-left:54px}.prop .karta::before{left:16px}}
+
+.znaczek.zly{background:#f6e3dc;color:#b4552e}
+.pas{margin:3px 0}
+.status{display:inline-block;background:var(--jasny);color:var(--zielen);border-radius:20px;padding:6px 14px;font-size:13px;margin:0 0 18px}
+</style></head><body>
+<header class="belka"><div class="belkaW"><img src="../logo-bialy.png" alt="New Orchard"><div><span class="marka">NEW ORCHARD</span><span class="belkaPod">raport akcji</span></div><a class="wroc" href="./" id="wroc">&larr; raporty</a></div></header>
+<main>
+<span class="etyk">Raport akcji · 22 listopada – 1 grudnia 2026</span>
+<h1>Green Week: −40 % na wszystko</h1>
+<span class="status">Akcja zakończona 1.12 o 9:00. Dane z 01.12.2026 11:07.</span>
+<p class="lead">Green Week dała 10 981 € i 95 zamówień. W te same dni rok temu (22–30.11.2025, w tym roku dodatkowo 1.12 do 9:00) było 7 568 € i 46 zamówień, czyli +45 % sprzedaży i +107 % zamówień. Najwięcej zamówień przyszło z Avocadostore, wejść bezpośrednich i darmowego Google. Reklama Meta kosztowała 869 € i nie zwróciła się, dlatego 29.11 wieczorem razem z Anią i Matem ją wyłączyliśmy.</p>
+<div class="kafle">
+ <div class="kafel mocny"><div class="liczba">10 981 €</div><div class="co">sprzedaż w czasie akcji</div><div class="male">95 zamówień · 145 sztuk</div></div>
+ <div class="kafel"><div class="liczba">+45 %</div><div class="co">do tych samych dni 2025</div><div class="male">rok temu 7 568 € · 46 zam.</div></div>
+ <div class="kafel"><div class="liczba">116 €</div><div class="co">średnie zamówienie</div><div class="male">rok temu 165 € (bez −40 %)</div></div>
+ <div class="kafel"><div class="liczba">869 €</div><div class="co">reklama Meta</div><div class="male">8 % sprzedaży · rok temu 544 €</div></div>
+</div>
+<p class="pod" style="margin-top:12px">Wszystkie zamówienia z Shopify (sklep + marketplace'y), bez anulowanych, kwoty brutto przed zwrotami. Zwroty z tych zamówień na dziś: 0 €. Tydzień przed akcją (13–21.11) było 1 855 € i 12 zamówień.</p>
+
+<h2>Green Week 2026 a te same dni 2025</h2>
+<p class="pod">22–30 listopada, Shopify. Rok temu w tych dniach nie było dużej promocji (rabaty z kodów tylko 146 €).</p>
+<div class="karta rr"><div class="rrW"><div class="nz"><b>Sprzedaż</b> <span class="znaczek dobry">2026 lepiej</span><br><span style="color:var(--cichy);font-size:12.5px">sklep + marketplace’y</span></div><div><div class="pas rok"><i style="width:68.92321758856622%"></i><b>7 568 €</b>&nbsp;2025</div><div class="pas teraz"><i style="width:100%"></i><b>10 981 €</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Zamówienia</b> <span class="znaczek dobry">2026 lepiej</span></div><div><div class="pas rok"><i style="width:48.421052631578945%"></i><b>46</b>&nbsp;2025</div><div class="pas teraz"><i style="width:100%"></i><b>95</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Średnie zamówienie</b> <span class="znaczek zly">2026 gorzej</span><br><span style="color:var(--cichy);font-size:12.5px">niżej przez −40 %</span></div><div><div class="pas rok"><i style="width:100%"></i><b>165 €</b>&nbsp;2025</div><div class="pas teraz"><i style="width:70.25361601750232%"></i><b>116 €</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Sklep internetowy</b> <span class="znaczek zly">2026 gorzej</span><br><span style="color:var(--cichy);font-size:12.5px">43 → 51 zamówień</span></div><div><div class="pas rok"><i style="width:100%"></i><b>7 391 €</b>&nbsp;2025</div><div class="pas teraz"><i style="width:91.55816480196356%"></i><b>6 767 €</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Marketplace’y</b> <span class="znaczek dobry">2026 lepiej</span><br><span style="color:var(--cichy);font-size:12.5px">3 → 44 zamówień</span></div><div><div class="pas rok"><i style="width:4.212032616021332%"></i><b>177 €</b>&nbsp;2025</div><div class="pas teraz"><i style="width:100%"></i><b>4 214 €</b>&nbsp;2026</div></div></div></div><div class="legenda"><span class="r">2025</span><span>2026</span></div>
+<p class="pod" style="margin-top:12px">Wzrost dały głównie marketplace'y. Sam sklep sprzedał podobnie jak rok temu, przy cenach niższych o 40 %.</p>
+
+<h2>Sprzedaż dzień po dniu</h2>
+<p class="pod">Dzień według czasu w Zurychu. Szary pasek: ten sam dzień kalendarza w 2025.</p>
+<div class="karta rr"><div class="rrW"><div class="nz">nd 22.11 · <b>7 zam.</b></div><div><div class="pas teraz"><i style="width:31.28035822707953%"></i><b>824 €</b></div><div class="pas rok"><i style="width:32.313676381299324%"></i>852 € · 5 zam. rok temu</div></div></div><div class="rrW"><div class="nz">pn 23.11 · <b>7 zam.</b></div><div><div class="pas teraz"><i style="width:32.6571038251366%"></i><b>861 €</b></div><div class="pas rok"><i style="width:43.90558591378262%"></i>1 157 € · 7 zam. rok temu</div></div></div><div class="rrW"><div class="nz">wt 24.11 · <b>7 zam.</b></div><div><div class="pas teraz"><i style="width:47.73489678202792%"></i><b>1 258 €</b></div><div class="pas rok"><i style="width:28.49081663630843%"></i>751 € · 6 zam. rok temu</div></div></div><div class="rrW"><div class="nz">śr 25.11 · <b>7 zam.</b></div><div><div class="pas teraz"><i style="width:27.227534911961133%"></i><b>718 €</b></div><div class="pas rok"><i style="width:28.785291438979954%"></i>759 € · 5 zam. rok temu</div></div></div><div class="rrW"><div class="nz">czw 26.11 · <b>8 zam.</b></div><div><div class="pas teraz"><i style="width:33.30904675166969%"></i><b>878 €</b></div><div class="pas rok"><i style="width:11.067850637522767%"></i>292 € · 2 zam. rok temu</div></div></div><div class="rrW"><div class="nz">pt 27.11 · <b>9 zam.</b></div><div><div class="pas teraz"><i style="width:33.02292046144505%"></i><b>870 €</b></div><div class="pas rok"><i style="width:5.589708561020036%"></i>147 € · 1 zam. rok temu</div></div></div><div class="rrW"><div class="nz">sob 28.11 · <b>22 zam.</b></div><div><div class="pas teraz"><i style="width:100%"></i><b>2 635 €</b></div><div class="pas rok"><i style="width:18.55760473588342%"></i>489 € · 4 zam. rok temu</div></div></div><div class="rrW"><div class="nz">nd 29.11 · <b>20 zam.</b></div><div><div class="pas teraz"><i style="width:68.68093503339404%"></i><b>1 810 €</b></div><div class="pas rok"><i style="width:58.94732847601699%"></i>1 553 € · 8 zam. rok temu</div></div></div><div class="rrW"><div class="nz">pn 30.11 · <b>7 zam.</b></div><div><div class="pas teraz"><i style="width:23.881299332119%"></i><b>629 €</b></div><div class="pas rok"><i style="width:59.54234972677593%"></i>1 569 € · 8 zam. rok temu</div></div></div><div class="rrW"><div class="nz">wt 1.12 (do 9:00) · <b>1 zam.</b></div><div><div class="pas teraz"><i style="width:18.901791135397687%"></i><b>498 €</b></div><div class="pas rok"><i style="width:35.343806921675764%"></i>931 € · 7 zam. rok temu</div></div></div></div>
+<div class="legenda"><span>2026</span><span class="r">2025</span></div>
+<p class="pod" style="margin-top:12px">Najmocniejsze były 28.11 (Black Friday) i 29.11 (mail „last call”). Ostatni dzień, 30.11, był słaby: kto chciał kupić, kupił w weekend.</p>
+
+<h2>Skąd przyszły zamówienia</h2>
+<p class="pod">Shopify: ostatnie źródło wizyty przed zakupem, marketplace'y według tagu lub notatki zamówienia. „Źródło nieznane” to zakupy w sklepie od osób, które nie zgodziły się na cookies, więc Shopify nie wie, skąd przyszły (mogą być z maili, Instagrama albo reklamy).</p>
+<div class="karta tabW"><table class="tab"><tr><th>Źródło</th><th style="text-align:right">Zamówienia</th><th style="text-align:right">Sprzedaż</th><th style="text-align:right">Udział</th></tr>
+<tr><td>Wejście bezpośrednie</td><td class="l">22</td><td class="l">3 195 €</td><td class="l">29 %</td></tr><tr><td>Avocadostore</td><td class="l">33</td><td class="l">2 867 €</td><td class="l">26 %</td></tr><tr><td>Google (bezpłatnie)</td><td class="l">12</td><td class="l">1 512 €</td><td class="l">14 %</td></tr><tr><td>Sklep, źródło nieznane (bez zgody na cookies)</td><td class="l">9</td><td class="l">1 107 €</td><td class="l">10 %</td></tr><tr><td>Shop Like You Give a Damn</td><td class="l">8</td><td class="l">1 005 €</td><td class="l">9 %</td></tr><tr><td>ChatGPT i inne AI</td><td class="l">3</td><td class="l">249 €</td><td class="l">2 %</td></tr><tr><td>Wolf &amp; Badger</td><td class="l">2</td><td class="l">212 €</td><td class="l">2 %</td></tr><tr><td>Instagram / Facebook (bez reklamy)</td><td class="l">1</td><td class="l">212 €</td><td class="l">2 %</td></tr><tr><td>Reklama Meta</td><td class="l">2</td><td class="l">169 €</td><td class="l">2 %</td></tr><tr><td>Google Ads</td><td class="l">1</td><td class="l">165 €</td><td class="l">2 %</td></tr><tr><td>Inne: https://shopify.com/</td><td class="l">1</td><td class="l">158 €</td><td class="l">1 %</td></tr><tr><td>Faire (hurt)</td><td class="l">1</td><td class="l">130 €</td><td class="l">1 %</td></tr></table></div>
+
+<h2>Co kupiono</h2>
+<div class="karta tabW"><table class="tab"><tr><th>Produkt</th><th style="text-align:right">Sztuk</th></tr>
+<tr><td>Gloves Black</td><td class="l">12</td></tr><tr><td>Gloves Blue</td><td class="l">7</td></tr><tr><td>Short Boots Caramel</td><td class="l">7</td></tr><tr><td>Water Repellent Vegan Spray</td><td class="l">6</td></tr><tr><td>Gloves Red</td><td class="l">6</td></tr><tr><td>Beanie Black</td><td class="l">5</td></tr><tr><td>Short Boots Green</td><td class="l">4</td></tr><tr><td>Medium Boots Caramel</td><td class="l">4</td></tr><tr><td>Insole Faux Fur Black</td><td class="l">4</td></tr><tr><td>Gloves Grey</td><td class="l">4</td></tr><tr><td>Short Boots Black (Unisex)</td><td class="l">3</td></tr><tr><td>Gloves Beige</td><td class="l">3</td></tr><tr><td>Long Boots Black</td><td class="l">3</td></tr><tr><td>Upcycled Vegan Scrunchie Beige</td><td class="l">3</td></tr></table></div>
+<p class="pod" style="margin-top:12px">Kraje: DE 58, GB 6, AT 5, IT 5, US 4, NL 4, CH 2, BE 2. W tabeli nie ma zamówienia #1597: 16 sztuk Sports Vegan Tierry White za 197 €.</p>
+
+<h2>Strona: ruch i koszyki</h2>
+<p class="pod">Google Analytics 4, 22–30.11 (tylko osoby, które zgodziły się na cookies).</p>
+<div class="karta tabW"><table class="tab"><tr><th></th><th style="text-align:right">Green Week 2026</th><th style="text-align:right">Te same dni 2025</th></tr>
+<tr><td>Wizyty</td><td class="l">2 302</td><td class="l">2 641</td></tr>
+<tr><td>Dodania do koszyka</td><td class="l">195</td><td class="l">182</td></tr>
+<tr><td>Zakupy (w GA4)</td><td class="l">39</td><td class="l">40</td></tr></table></div>
+
+<h2>Reklama Meta: 2026 a 2025</h2>
+<p class="pod">Meta Ads, te same dni 22–30 listopada. Zakupy według piksela Meta.</p>
+<div class="kafle">
+ <div class="kafel"><div class="liczba">2,0×</div><div class="co">droższe wyświetlenia</div><div class="male">41 € zamiast 21 € za 1000</div></div>
+ <div class="kafel"><div class="liczba">2,2 %</div><div class="co">klikalność</div><div class="male">rok temu 2,1 %</div></div>
+ <div class="kafel"><div class="liczba">97 €</div><div class="co">koszt jednego zakupu</div><div class="male">rok temu 34 €</div></div>
+ <div class="kafel mocny"><div class="liczba">1,4 ×</div><div class="co">zwrot z reklamy</div><div class="male">rok temu 5,3 ×</div></div>
+</div>
+<div style="height:14px"></div>
+<div class="karta rr"><div class="rrW"><div class="nz"><b>Wydane</b> </div><div><div class="pas rok"><i style="width:62.56025031922604%"></i><b>544 €</b>&nbsp;2025</div><div class="pas teraz"><i style="width:100%"></i><b>869 €</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Cena 1000 wyświetleń</b> <span class="znaczek zly">2026 gorzej</span><br><span style="color:var(--cichy);font-size:12.5px">ile kosztuje pokazanie reklamy 1000 razy</span></div><div><div class="pas rok"><i style="width:50.7066791963168%"></i><b>20,6 €</b>&nbsp;2025</div><div class="pas teraz"><i style="width:100%"></i><b>40,7 €</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Cena kliknięcia</b> <span class="znaczek zly">2026 gorzej</span></div><div><div class="pas rok"><i style="width:52.54610953071683%"></i><b>0,98 €</b>&nbsp;2025</div><div class="pas teraz"><i style="width:100%"></i><b>1,86 €</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Klikalność (CTR)</b> <span class="znaczek dobry">2026 lepiej</span><br><span style="color:var(--cichy);font-size:12.5px">jaki % osób kliknął w reklamę</span></div><div><div class="pas rok"><i style="width:96.499397670298%"></i><b>2,1 %</b>&nbsp;2025</div><div class="pas teraz"><i style="width:100%"></i><b>2,2 %</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Dodania do koszyka</b> <span class="znaczek zly">2026 gorzej</span></div><div><div class="pas rok"><i style="width:100%"></i><b>59</b>&nbsp;2025</div><div class="pas teraz"><i style="width:66.10169491525424%"></i><b>39</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Rozpoczęte zamówienia</b> <span class="znaczek zly">2026 gorzej</span></div><div><div class="pas rok"><i style="width:100%"></i><b>41</b>&nbsp;2025</div><div class="pas teraz"><i style="width:39.02439024390244%"></i><b>16</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Zakupy</b> <span class="znaczek zly">2026 gorzej</span></div><div><div class="pas rok"><i style="width:100%"></i><b>16</b>&nbsp;2025</div><div class="pas teraz"><i style="width:56.25%"></i><b>9</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Wartość zakupów</b> <span class="znaczek zly">2026 gorzej</span></div><div><div class="pas rok"><i style="width:100%"></i><b>2 866 €</b>&nbsp;2025</div><div class="pas teraz"><i style="width:40.978207015903365%"></i><b>1 174 €</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Koszt jednego zakupu</b> <span class="znaczek zly">2026 gorzej</span></div><div><div class="pas rok"><i style="width:35.19014080456465%"></i><b>34 €</b>&nbsp;2025</div><div class="pas teraz"><i style="width:100%"></i><b>97 €</b>&nbsp;2026</div></div></div><div class="rrW"><div class="nz"><b>Zwrot z reklamy (ROAS)</b> <span class="znaczek zly">2026 gorzej</span><br><span style="color:var(--cichy);font-size:12.5px">ile € sprzedaży na 1 € reklamy</span></div><div><div class="pas rok"><i style="width:100%"></i><b>5,3 ×</b>&nbsp;2025</div><div class="pas teraz"><i style="width:25.636068885479794%"></i><b>1,4 ×</b>&nbsp;2026</div></div></div></div><div class="legenda"><span class="r">2025</span><span>2026</span></div>
+<p class="pod" style="margin-top:12px">W Shopify z linku reklamy przyszło 2 zamówienia (169 €). Ludzie klikali tak samo jak rok temu, ale wyświetlenia były 2 razy droższe i mniej osób kupowało po kliknięciu.</p>
+<div class="prop" style="margin-top:12px">
+ <div class="karta"><h3>Drogi tydzień Black Friday</h3><p>W tym tygodniu reklamuje się najwięcej marek, więc wyświetlenia drożeją.</p></div>
+ <div class="karta"><h3>Nowe osoby zamiast znajomych marki</h3><p>W tym roku reklama trafiała do nowych osób w Niemczech i Austrii. Do sprawdzenia, czy kampania z 2025 trafiała też do osób, które już były na stronie. Takie osoby kupują dużo częściej.</p></div>
+ <div class="karta"><h3>Kampania od zera</h3><p>Kampania Green Week ruszyła 21.11, Meta miała mało czasu na naukę.</p></div>
+</div>
+<p class="pod" style="margin-top:12px">Koszt jednego zakupu według piksela: 97 €. Przy −40 % na parze zostaje ok. 33–63 € (koszt pary ok. 110 €), więc reklama była na minusie. 29.11 o 23:28 wszystkie kampanie Meta zostały wyłączone (decyzja Ani i Mata).</p>
+<div class="karta tabW" style="margin-top:12px"><table class="tab"><tr><th>Reklama</th><th style="text-align:right">Wydane</th><th style="text-align:right">Kliknięcia</th><th style="text-align:right">Zakupy</th></tr>
+<tr><td>cold_en · gw25_pies (z 2025)</td><td class="l">213 €</td><td class="l">135</td><td class="l">3</td></tr><tr><td>cold_de · 7_everything_dog</td><td class="l">114 €</td><td class="l">48</td><td class="l">3</td></tr><tr><td>cold_de · gw25_pies (z 2025)</td><td class="l">95 €</td><td class="l">37</td><td class="l">0</td></tr><tr><td>cold_en · wideo by nature (2025, tekst GW)</td><td class="l">76 €</td><td class="l">76</td><td class="l">0</td></tr><tr><td>cold_en · 4_green_week_40</td><td class="l">66 €</td><td class="l">39</td><td class="l">0</td></tr><tr><td>cold_en · 7_everything_dog</td><td class="l">48 €</td><td class="l">27</td><td class="l">1</td></tr><tr><td>cold_de · wideo marina avocado (UGC)</td><td class="l">42 €</td><td class="l">18</td><td class="l">1</td></tr><tr><td>cold_en · 7_everything_dog · LAST DAYS</td><td class="l">39 €</td><td class="l">22</td><td class="l">0</td></tr></table></div>
+
+<h2>Maile</h2>
+<div class="karta tabW"><table class="tab"><tr><th>Kampania</th><th style="text-align:right">Wysłano</th><th style="text-align:right">Otwarcia</th><th style="text-align:right">Kliknięcia</th><th style="text-align:right">Zamówienia</th></tr>
+<tr><td>22.11 start Green Week EN</td><td class="l">819</td><td class="l">321 (39 %)</td><td class="l">23</td><td class="l">3 · 386 €</td></tr><tr><td>22.11 start Green Week DE</td><td class="l">119</td><td class="l">41 (35 %)</td><td class="l">4</td><td class="l">0 · 0 €</td></tr><tr><td>27.11 GW Christmas gifts EN</td><td class="l">862</td><td class="l">298 (35 %)</td><td class="l">13</td><td class="l">2 · 360 €</td></tr><tr><td>27.11 GW Christmas gifts DE</td><td class="l">116</td><td class="l">29 (25 %)</td><td class="l">1</td><td class="l">0 · 0 €</td></tr><tr><td>29.11 GW last call EN (otwierający)</td><td class="l">173</td><td class="l">109 (63 %)</td><td class="l">4</td><td class="l">0 · 0 €</td></tr><tr><td>29.11 GW last call DE (otwierający)</td><td class="l">18</td><td class="l">10 (56 %)</td><td class="l">1</td><td class="l">0 · 0 €</td></tr></table></div>
+<div class="karta tabW" style="margin-top:12px"><table class="tab"><tr><th>Automatyczne maile</th><th style="text-align:right">Wysłano</th><th style="text-align:right">Zamówienia</th></tr>
+<tr><td>Porzucona kasa</td><td class="l">42</td><td class="l">4 · 516 €</td></tr><tr><td>Powitanie nowych zapisanych</td><td class="l">31</td><td class="l">3 · 515 €</td></tr><tr><td>Porzucony koszyk</td><td class="l">22</td><td class="l">2 · 351 €</td></tr><tr><td>Powrót po 1–2 miesiącach</td><td class="l">9</td><td class="l">0 · 0 €</td></tr><tr><td>Powrót po 11 miesiącach</td><td class="l">14</td><td class="l">0 · 0 €</td></tr><tr><td>Podziękowanie po zakupie</td><td class="l">77</td><td class="l">0 · 0 €</td></tr></table></div>
+<p class="pod" style="margin-top:12px">Zamówienia według Klaviyo (zakup w ciągu 5 dni od otwarcia lub kliknięcia).</p>
+
+<h2>Instagram</h2><div class="karta tabW"><table class="tab"><tr><th>Publikacja</th><th style="text-align:right">Polubienia</th><th style="text-align:right">Komentarze</th></tr><tr><td>Breakfast, but make it a tee. <span class="znaczek">rolka</span></td><td class="l">19</td><td class="l">1</td></tr><tr><td>We don't do black. Well, except the boots. <span class="znaczek">post</span></td><td class="l">7</td><td class="l">0</td></tr><tr><td>You pick the pair, the dog picks the route. <span class="znaczek">post</span></td><td class="l">10</td><td class="l">1</td></tr><tr><td>Stop the video on your pair. <span class="znaczek">rolka</span></td><td class="l">17</td><td class="l">0</td></tr></table></div>
+
+<h2>Uczciwie: co nie zadziałało</h2>
+<div class="prop">
+ <div class="karta"><h3>Reklama Meta</h3><p>869 € wydane, 9 zakupów według piksela (1 174 €) i 2 zamówienia z linku reklamy w Shopify. Rok temu w te same dni 544 € dało 16 zakupów według piksela. Ludzie klikali i dodawali do koszyka, ale kupowali mało.</p></div>
+ <div class="karta"><h3>Ostatni dzień</h3><p>30.11 było tylko 7 zamówień (629 €). Sprzedaż przesunęła się na weekend 28–29.11.</p></div>
+ <div class="karta"><h3>Maile po niemiecku</h3><p>Lista DE jest mała (ok. 119 osób) i maile DE nie dały zamówień. Maile EN dały 5 zamówień.</p></div>
+</div>
+
+<h2>Do rozmowy na spotkaniu</h2>
+<div class="prop">
+ <div class="karta"><h3>Grudzień</h3><p>Rok temu grudzień dał 6 984 € (54 zamówienia) przy Meta 1 864 €. W tym roku Meta jest wyłączona. Jak sprzedajemy w grudniu: maile, Instagram, marketplace'y?</p></div>
+ <div class="karta"><h3>Nowi zapisani z Green Week</h3><p>Osoby, które zapisały się w czasie akcji, dostaną od 1.12 zwykły kod powitalny (kod nie działa na przecenione produkty).</p></div>
+ <div class="karta"><h3>Analiza zimy 2025/26</h3><p>Pełne liczby za grudzień–luty zeszłego sezonu: <a href="zima-2025-26.html">raport zimowy</a>. Raporty Wolf &amp; Badger są pobrane na Dysk.</p></div>
+</div>
+<p class="stopka">Źródła: Shopify, Shopify Analytics, Meta Ads, Klaviyo, Google Analytics 4, Instagram. Ostatnie zamówienie w raporcie: #1655 (01.12.2026 06:52). Przygotowanie: ZOVU.</p>
+</main></body></html>
