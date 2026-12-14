@@ -104,12 +104,12 @@ h2{font-size:24px;font-weight:400;margin:52px 0 6px}
 <div class="kafle">
   <div class="kafel mocny"><div class="liczba">5 310 €</div><div class="co">zamówienia w tygodniu</div><div class="male">37 zam., w tym hurt Faire 479 USD<br>rok temu 1 528 € (14 zam.)</div></div>
   <div class="kafel"><div class="liczba">2 937 €</div><div class="co">sklep internetowy</div><div class="male">19 zamówień<br>marketplace'y 1 894 € (17 zam.)</div></div>
-  <div class="kafel"><div class="liczba">280 €</div><div class="co">wydane na reklamę</div><div class="male">Google 168 € · Meta 112 €<br>rok temu 481 € (Meta)</div></div>
+  <div class="kafel"><div class="liczba">280 €</div><div class="co">wydane na reklamę</div><div class="male">Google 168 € · Meta 112 €<br>rok temu 541 € (Meta 481 € · Google 60 €)</div></div>
   <div class="kafel"><div class="liczba">7 par</div><div class="co">Short Caramel</div><div class="male">13 par butów w tygodniu<br>3 Short Caramel po przecenie od 12.12</div></div>
 </div>
 
 <h2>Ten tydzień a rok temu</h2>
-<p class="pod">Ten sam tydzień w 2025 (8–14.12) kontra teraz. Sprzedaż: wszystkie zamówienia w Shopify (sklep + marketplace'y + hurt), przed zwrotami. Reklama: w 2026 Meta i Google, w 2025 tylko Meta.</p>
+<p class="pod">Ten sam tydzień w 2025 (8–14.12) kontra teraz. Sprzedaż: wszystkie zamówienia w Shopify (sklep + marketplace'y + hurt), przed zwrotami. Reklama: Meta i Google Ads w obu latach.</p>
 <div class="karta">
   <div class="rr" id="rr">
 </div>
@@ -124,7 +124,7 @@ h2{font-size:24px;font-weight:400;margin:52px 0 6px}
   <tr><td>Ten tydzień 7–13.12<br><small style="color:var(--cichy)">Beat Santa −25 % na akcesoria od 8.12</small></td><td class="l"><b>5 310 €</b><br><small style="color:var(--cichy)">37 zam.</small></td><td class="l">1 528 €<br><small style="color:var(--cichy)">14 zam.</small></td><td class="l">+248 %</td></tr>
   <tr><td>Grudzień do 13.12<br><small style="color:var(--cichy)">2025: 1–14.12</small></td><td class="l"><b>8 891 €</b><br><small style="color:var(--cichy)">46 zam.</small></td><td class="l">3 854 €<br><small style="color:var(--cichy)">30 zam.</small></td><td class="l">+131 %</td></tr>
   <tr><td>Sezon od 1.09</td><td class="l"><b>33 788 €</b><br><small style="color:var(--cichy)">222 zam.</small></td><td class="l">19 235 €<br><small style="color:var(--cichy)">129 zam.</small></td><td class="l">+76 %</td></tr>
-  <tr><td>Cały grudzień 2025, dla porównania</td><td class="l">–</td><td class="l">6 984 €<br><small style="color:var(--cichy)">54 zam.</small></td><td class="l"></td></tr>
+  <tr><td>Grudzień 2026 do 13.12 obok całego grudnia 2025<br><small style="color:var(--cichy)">ile z grudnia 2025 już mamy</small></td><td class="l"><b>8 891 €</b><br><small style="color:var(--cichy)">46 zam., do 13.12</small></td><td class="l">6 984 €<br><small style="color:var(--cichy)">54 zam., cały grudzień</small></td><td class="l">+27 %<br><small style="color:var(--cichy)">już więcej niż cały grudzień 2025</small></td></tr>
 </table>
 </div>
 
@@ -264,12 +264,11 @@ h2{font-size:24px;font-weight:400;margin:52px 0 6px}
   function f(n){var s=String(n).split('.');return s[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(s[1]?','+s[1]:'')}
 
   // rok do roku
-  var rr=[['Sprzedaż w tygodniu',5310,1528,' €'],['Zamówienia',37,14,''],['Wydane na reklamę',280,481,' €','2026 Meta + Google, 2025 Meta'],['Kliknięcia w reklamy',289,510,'']];
+  var rr=[['Sprzedaż w tygodniu',5310,1528,' €'],['Cała reklama',280,541,' €','Meta + Google'],['Reklama jako % sprzedaży',5.3,35,' %','mniej = lepiej'],['Zamówienia',37,14,''],['Wydane na reklamę Meta',112,481,' €'],['Kliknięcia w reklamy Meta',52,510,''],['Klikalność reklam Meta',1.9,1.4,' %','','—','—'],['Koszyki z reklam Meta',1,25,''],['Zakupy z reklam Meta',0,2,''],['Koszt jednego koszyka Meta',111.7,19.2,' €','mniej = lepiej','— brak koszyków','— brak koszyków'],['Wydane na Google',168,60,' €'],['Kliknięcia w reklamy Google',237,165,'']];
   var h='';
-  rr.forEach(function(r){var mx=Math.max(r[1],r[2]);
-    h+='<div class="rrW"><div class="nz">'+r[0]+(r[4]?' <span style="color:var(--cichy);font-size:12px">('+r[4]+')</span>':'')+'</div><div>'+
-      '<div class="pas teraz"><i style="width:'+Math.max(2,r[1]/mx*78)+'%"></i><b>'+f(r[1])+r[3]+'</b></div>'+
-      '<div class="pas rok" style="margin-top:4px"><i style="width:'+Math.max(2,r[2]/mx*78)+'%"></i>'+f(r[2])+r[3]+'</div></div></div>';});
+  rr.forEach(function(r){var a=r[1],b=r[2],mx=Math.max(a||0,b||0)||1;
+    function pas(v,kl,txt,st){return '<div class="pas '+kl+'"'+(st||'')+'>'+(v===null?'<span style="color:var(--cichy)">'+(txt||'—')+'</span>':'<i style="width:'+Math.max(2,v/mx*78)+'%"></i>'+(kl==='teraz'?'<b>'+f(v)+r[3]+'</b>':f(v)+r[3]))+'</div>'}
+    h+='<div class="rrW"><div class="nz">'+r[0]+(r[4]?' <span style="color:var(--cichy);font-size:12px">('+r[4]+')</span>':'')+'</div><div>'+pas(a,'teraz',r[5])+pas(b,'rok',r[6],' style="margin-top:4px"')+'</div></div>';});
   document.getElementById('rr').innerHTML=h;
 
   function bary(el,dane,opt){
@@ -284,8 +283,8 @@ h2{font-size:24px;font-weight:400;margin:52px 0 6px}
     });
     el.innerHTML=s+'</svg>';
   }
-  bary(document.getElementById('w1'),[['2–8.11',636],['9–15.11',732],['16–22.11',3551],['23–29.11',9658,0,'Green Week'],['30.11–6.12',4210],['7–13.12',5310,1,'ten tydzień']],{aria:'Sprzedaż tygodniowa'});
+  bary(document.getElementById('w1'),[['2–8.11',602],['9–15.11',554],['16–22.11',2690],['23–29.11',9029,0,'Green Week'],['30.11–6.12',4210],['7–13.12',5310,1,'ten tydzień']],{aria:'Sprzedaż tygodniowa'});
 })();
 </script>
-<script src="kalendarz.js?v=17"></script>
+<script src="kalendarz.js?v=18"></script>
 </body></html>

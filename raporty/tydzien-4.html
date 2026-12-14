@@ -337,14 +337,11 @@ sel.value=R.findIndex(r=>r[0]==='2025-10-27');sel.onchange=pokaz;pokaz();
   function f(n){var s=String(n).split('.');return s[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(s[1]?','+s[1]:'')}
 
   // rok do roku
-  var rr=[['Sprzedaż',3596,2861,' €'],['Zamówienia',23,16,''],['Średnie zamówienie',156,179,' €'],['Wydane na reklamę (Meta + Google)',667,694,' €'],['Reklama jako % sprzedaży',19,24,' %','mniej = lepiej'],['Kliknięcia w reklamy Meta',884,518,''],['Klikalność reklam Meta',2.1,0.9,' %'],['Koszyki z reklam Meta',34,47,''],['Koszt jednego koszyka',19,13.7,' €','mniej = lepiej'],['Zakupy według Meta',6,7,'']];
+  var rr=[['Sprzedaż',3596,2861,' €'],['Cała reklama',702,694,' €','Meta + Google'],['Reklama jako % sprzedaży',20,24,' %','mniej = lepiej'],['Zamówienia',23,16,''],['Średnie zamówienie',156,179,' €'],['Wydane na reklamę Meta',689,646,' €'],['Kliknięcia w reklamy Meta',890,518,''],['Klikalność reklam Meta',2.1,0.9,' %','','—','—'],['Koszyki z reklam Meta',34,47,''],['Zakupy z reklam Meta',6,7,''],['Koszt jednego koszyka Meta',20.3,13.7,' €','mniej = lepiej','— brak koszyków','— brak koszyków'],['Wydane na Google',13,49,' €'],['Kliknięcia w reklamy Google',28,118,'']];
   var h='';
-  rr.forEach(function(r,i){var mx=Math.max(r[1],r[2]);
-    var zm=r[2]?Math.round((r[1]-r[2])/r[2]*100):0, dobrze=r[4]?zm<0:zm>0;
-    var zmT='<span style="display:block;font-size:12.5px;font-weight:600;color:'+(zm===0?'var(--cichy)':(dobrze?'var(--zielen)':'var(--zm)'))+'">'+(zm>0?'+':zm<0?'−':'')+Math.abs(zm)+' % do roku temu</span>';
-    h+='<div class="rrW"><div class="nz">'+r[0]+(r[4]?' <span style="color:var(--cichy);font-size:12px">('+r[4]+')</span>':'')+(i<3?zmT:'')+'</div><div>'+
-      '<div class="pas teraz"><i style="width:'+Math.max(2,r[1]/mx*78)+'%"></i><b>'+f(r[1])+r[3]+'</b></div>'+
-      '<div class="pas rok" style="margin-top:4px"><i style="width:'+Math.max(2,r[2]/mx*78)+'%"></i>'+f(r[2])+r[3]+'</div></div></div>';});
+  rr.forEach(function(r){var a=r[1],b=r[2],mx=Math.max(a||0,b||0)||1;
+    function pas(v,kl,txt,st){return '<div class="pas '+kl+'"'+(st||'')+'>'+(v===null?'<span style="color:var(--cichy)">'+(txt||'—')+'</span>':'<i style="width:'+Math.max(2,v/mx*78)+'%"></i>'+(kl==='teraz'?'<b>'+f(v)+r[3]+'</b>':f(v)+r[3]))+'</div>'}
+    h+='<div class="rrW"><div class="nz">'+r[0]+(r[4]?' <span style="color:var(--cichy);font-size:12px">('+r[4]+')</span>':'')+'</div><div>'+pas(a,'teraz',r[5])+pas(b,'rok',r[6],' style="margin-top:4px"')+'</div></div>';});
   document.getElementById('rr').innerHTML=h;
 
   function bary(el,dane,opt){

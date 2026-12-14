@@ -108,7 +108,7 @@ h2{font-size:24px;font-weight:400;margin:52px 0 6px}
 </div>
 
 <h2>Ten tydzień a rok temu</h2>
-<p class="pod">Ten sam tydzień w 2025 (3–9.11) kontra teraz. Sprzedaż: wszystkie zamówienia w Shopify (sklep + marketplace'y) po zwrotach, reklama według Meta.</p>
+<p class="pod">Ten sam tydzień w 2025 (3–9.11) kontra teraz. Sprzedaż: wszystkie zamówienia w Shopify (sklep + marketplace'y) po zwrotach, reklama według Meta i Google Ads. Zamówienia: wszystkie w Shopify w tym tygodniu.</p>
 <div class="karta">
   <div class="rr" id="rr"></div>
   <div class="legenda"><span>2026</span><span class="r">2025, ten sam tydzień</span></div>
@@ -243,12 +243,11 @@ h2{font-size:24px;font-weight:400;margin:52px 0 6px}
   function f(n){var s=String(n).split('.');return s[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(s[1]?','+s[1]:'')}
 
   // rok do roku
-  var rr=[['Sprzedaż w tygodniu (po zwrotach)',221,1416,' €'],['Wydane na reklamę Meta',123,423,' €'],['Reklama jako % sprzedaży',56,30,' %','mniej = lepiej'],['Zamówienia',5,12,''],['Kliknięcia w reklamy Meta',241,349,''],['Klikalność reklam Meta',4.8,1.2,' %'],['Koszyki z reklam Meta',10,8,''],['Koszt jednego koszyka',12.3,52.9,' €','mniej = lepiej']];
+  var rr=[['Sprzedaż w tygodniu (po zwrotach)',221,1416,' €'],['Cała reklama',151,468,' €','Meta + Google'],['Reklama jako % sprzedaży',68,33,' %','mniej = lepiej'],['Zamówienia',7,12,''],['Wydane na reklamę Meta',139,423,' €'],['Kliknięcia w reklamy Meta',274,349,''],['Klikalność reklam Meta',4.7,1.2,' %','','—','—'],['Koszyki z reklam Meta',12,8,''],['Zakupy z reklam Meta',0,2,''],['Koszt jednego koszyka Meta',11.6,52.9,' €','mniej = lepiej','— brak koszyków','— brak koszyków'],['Wydane na Google',12,45,' €'],['Kliknięcia w reklamy Google',29,93,'']];
   var h='';
-  rr.forEach(function(r){var mx=Math.max(r[1],r[2]);
-    h+='<div class="rrW"><div class="nz">'+r[0]+(r[4]?' <span style="color:var(--cichy);font-size:12px">('+r[4]+')</span>':'')+'</div><div>'+
-      '<div class="pas teraz"><i style="width:'+Math.max(2,r[1]/mx*78)+'%"></i><b>'+f(r[1])+r[3]+'</b></div>'+
-      '<div class="pas rok" style="margin-top:4px"><i style="width:'+Math.max(2,r[2]/mx*78)+'%"></i>'+f(r[2])+r[3]+'</div></div></div>';});
+  rr.forEach(function(r){var a=r[1],b=r[2],mx=Math.max(a||0,b||0)||1;
+    function pas(v,kl,txt,st){return '<div class="pas '+kl+'"'+(st||'')+'>'+(v===null?'<span style="color:var(--cichy)">'+(txt||'—')+'</span>':'<i style="width:'+Math.max(2,v/mx*78)+'%"></i>'+(kl==='teraz'?'<b>'+f(v)+r[3]+'</b>':f(v)+r[3]))+'</div>'}
+    h+='<div class="rrW"><div class="nz">'+r[0]+(r[4]?' <span style="color:var(--cichy);font-size:12px">('+r[4]+')</span>':'')+'</div><div>'+pas(a,'teraz',r[5])+pas(b,'rok',r[6],' style="margin-top:4px"')+'</div></div>';});
   document.getElementById('rr').innerHTML=h;
 
   function bary(el,dane,opt){
@@ -263,7 +262,7 @@ h2{font-size:24px;font-weight:400;margin:52px 0 6px}
     });
     el.innerHTML=s+'</svg>';
   }
-  bary(document.getElementById('w1'),[['21–27.09',1893],['28.09–4.10',512],['5–11.10',2887,0,'start reklam'],['12–18.10',1199],['19–25.10',1569],['26.10–1.11',2987,0,'urodziny'],['2–8.11',506,1,'ten tydzień']],{aria:'Sprzedaż tygodniowa'});
+  bary(document.getElementById('w1'),[['21–27.09',1893],['28.09–4.10',459],['5–11.10',2612,0,'start reklam'],['12–18.10',861],['19–25.10',1569],['26.10–1.11',2925,0,'urodziny'],['2–8.11',602,1,'ten tydzień']],{aria:'Sprzedaż tygodniowa'});
   bary(document.getElementById('w2'),[['6.10', 0], ['13.10', 936], ['20.10', 701], ['27.10', 2861, 1, 'urodziny'], ['3.11', 1416, 0, 'ten tydzień'], ['10.11', 400], ['17.11', 2362], ['24.11', 5560, 1, 'Green Week −40 %'], ['1.12', 2326], ['8.12', 1528], ['15.12', 448], ['22.12', 1142]],{aria:'Sprzedaż tygodniowa w sezonie 2025'});
 })();
 </script>

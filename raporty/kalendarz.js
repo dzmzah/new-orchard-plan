@@ -9,12 +9,13 @@
     {od:'2026-11-02',url:'tydzien-5.html',nr:5,okres:'2–8 listopada 2026',sprzedaz:'221 €',reklama:'123 €',zdanie:'Tydzień po urodzinach: 5 zamówień tylko z marketplace’ów (506 €, po zwrotach 221 €), sklep internetowy 0. Przygotowania do Green Week.'},
     {od:'2026-11-09',url:'tydzien-6.html',nr:6,okres:'9–15 listopada 2026',sprzedaz:'399 €',reklama:'236 €',zdanie:'Same akcesoria: 9 zamówień za 554 € (po zwrotach 399 €, rok temu 400 €), 0 par butów. Reklama bez zakupu wyłączona, start early access i gotowa kampania Green Week.'},
     {od:'2026-11-16',url:'tydzien-7.html',nr:7,okres:'16–22 listopada 2026',sprzedaz:'1 902 €',reklama:'140 €',zdanie:'15 zamówień za 1 902 € + hurt Faire, 7 par butów. Start Green Week 22.11: 824 € w jeden dzień.'},
+    {od:'2026-11-23',url:'tydzien-7b.html',nr:'7b',okres:'Green Week · 23–29 listopada 2026',sprzedaz:'9 029 €',reklama:'752 €',zdanie:'Pełny tydzień Green Week −40 %: 80 zamówień za 9 029 € (rok temu 5 560 €), sobota 28.11 22 zamówienia. Meta 738 € za 7 zakupów, wyłączona 29.11.'},
     {od:'2026-11-30',url:'tydzien-8.html',nr:8,okres:'30 listopada – 6 grudnia 2026',sprzedaz:'4 210 €',reklama:'17 €',zdanie:'16 zamówień za 4 210 € (rok temu 2 326 €). Koniec Green Week, potem 3 083 € w pełnych cenach, w tym 7 par w jednym zamówieniu. Meta wyłączona.'},
     {od:'2026-12-07',url:'tydzien-9.html',nr:9,okres:'7–13 grudnia 2026',sprzedaz:'5 310 €',reklama:'280 €',zdanie:'37 zamówień za 5 310 € (rok temu 1 528 €), ze sklepu 2 937 €. Short Caramel 7 par. Beat Santa −25 % na akcesoria i Vegan Gift Guide; reklama Meta bez zakupu.'}
   ];
   var MIES=['Styczeń','Luty','Marzec','Kwiecień','Maj','Czerwiec','Lipiec','Sierpień','Wrzesień','Październik','Listopad','Grudzień'];
   var el=document.getElementById('kalendarz');if(!el)return;
-  var biezacy=+el.getAttribute('data-nr');
+  var biezacy=el.getAttribute('data-nr');
   function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
   function raport(pon){for(var i=0;i<RAPORTY.length;i++)if(RAPORTY[i].od===iso(pon))return RAPORTY[i];return null}
   var dzis=iso(new Date()),h='';
@@ -23,7 +24,7 @@
     var pon=new Date(pierwszy);pon.setDate(pon.getDate()-((pon.getDay()+6)%7));
     h+='<div class="kMies"><div class="kNaz">'+MIES[mi]+' '+rok+'</div><div class="kSiatka"><span>pn</span><span>wt</span><span>śr</span><span>cz</span><span>pt</span><span>sb</span><span>nd</span>';
     while(pon<=ost){
-      var r=raport(pon),kl='kTydz'+(r?' jest':'')+(r&&r.nr===biezacy?' teraz':'');
+      var r=raport(pon),kl='kTydz'+(r?' jest':'')+(r&&String(r.nr)===biezacy?' teraz':'');
       h+=r?'<a class="'+kl+'" href="'+r.url+'" title="Raport · tydzień '+r.nr+'">':'<div class="'+kl+'">';
       for(var d=0;d<7;d++){var x=new Date(pon);x.setDate(pon.getDate()+d);
         h+='<span class="'+(x.getMonth()!==mi?'poza':'')+(iso(x)===dzis?' dzis':'')+'">'+x.getDate()+'</span>';}

@@ -108,7 +108,7 @@ h2{font-size:24px;font-weight:400;margin:52px 0 6px}
 </div>
 
 <h2>Ten tydzień a rok temu</h2>
-<p class="pod">Ten sam tydzień w 2025 (17–23.11) kontra teraz. Sprzedaż: zamówienia detaliczne w Shopify (sklep + marketplace'y), bez hurtu Faire, przed zwrotami. Reklama według Meta.</p>
+<p class="pod">Ten sam tydzień w 2025 (17–23.11) kontra teraz. Sprzedaż: zamówienia detaliczne w Shopify (sklep + marketplace'y), bez hurtu Faire, przed zwrotami. Reklama według Meta i Google Ads.</p>
 <div class="karta">
   <div class="rr" id="rr"></div>
   <div class="legenda"><span>2026</span><span class="r">2025, ten sam tydzień</span></div>
@@ -212,12 +212,11 @@ h2{font-size:24px;font-weight:400;margin:52px 0 6px}
   function f(n){var s=String(n).split('.');return s[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(s[1]?','+s[1]:'')}
 
   // rok do roku
-  var rr=[['Sprzedaż w tygodniu',1902,2362,' €'],['Wydane na reklamę Meta',140,425,' €'],['Zamówienia',15,16,''],['Kliknięcia w reklamy Meta',134,396,''],['Koszyki z reklam Meta',5,32,''],['Zakupy z reklam Meta',1,5,'']];
+  var rr=[['Sprzedaż w tygodniu',1902,2362,' €'],['Cała reklama',154,461,' €','Meta + Google'],['Reklama jako % sprzedaży',8.1,20,' %','mniej = lepiej'],['Zamówienia',15,16,''],['Wydane na reklamę Meta',140,425,' €'],['Kliknięcia w reklamy Meta',134,396,''],['Klikalność reklam Meta',2.7,1.8,' %','','—','—'],['Koszyki z reklam Meta',5,32,''],['Zakupy z reklam Meta',1,5,''],['Koszt jednego koszyka Meta',28.0,13.3,' €','mniej = lepiej','— brak koszyków','— brak koszyków'],['Wydane na Google',14,36,' €'],['Kliknięcia w reklamy Google',24,93,'']];
   var h='';
-  rr.forEach(function(r){var mx=Math.max(r[1],r[2]);
-    h+='<div class="rrW"><div class="nz">'+r[0]+(r[4]?' <span style="color:var(--cichy);font-size:12px">('+r[4]+')</span>':'')+'</div><div>'+
-      '<div class="pas teraz"><i style="width:'+Math.max(2,r[1]/mx*78)+'%"></i><b>'+f(r[1])+r[3]+'</b></div>'+
-      '<div class="pas rok" style="margin-top:4px"><i style="width:'+Math.max(2,r[2]/mx*78)+'%"></i>'+f(r[2])+r[3]+'</div></div></div>';});
+  rr.forEach(function(r){var a=r[1],b=r[2],mx=Math.max(a||0,b||0)||1;
+    function pas(v,kl,txt,st){return '<div class="pas '+kl+'"'+(st||'')+'>'+(v===null?'<span style="color:var(--cichy)">'+(txt||'—')+'</span>':'<i style="width:'+Math.max(2,v/mx*78)+'%"></i>'+(kl==='teraz'?'<b>'+f(v)+r[3]+'</b>':f(v)+r[3]))+'</div>'}
+    h+='<div class="rrW"><div class="nz">'+r[0]+(r[4]?' <span style="color:var(--cichy);font-size:12px">('+r[4]+')</span>':'')+'</div><div>'+pas(a,'teraz',r[5])+pas(b,'rok',r[6],' style="margin-top:4px"')+'</div></div>';});
   document.getElementById('rr').innerHTML=h;
 
   function bary(el,dane,opt){
@@ -232,7 +231,7 @@ h2{font-size:24px;font-weight:400;margin:52px 0 6px}
     });
     el.innerHTML=s+'</svg>';
   }
-  bary(document.getElementById('w1'),[['12–18.10',1199],['19–25.10',1569],['26.10–1.11',2987,0,'urodziny'],['2–8.11',636],['9–15.11',732],['16–22.11',1902,1,'ten tydzień']],{aria:'Sprzedaż tygodniowa'});
+  bary(document.getElementById('w1'),[['12–18.10',861],['19–25.10',1569],['26.10–1.11',2925,0,'urodziny'],['2–8.11',602],['9–15.11',554],['16–22.11',1902,1,'ten tydzień']],{aria:'Sprzedaż tygodniowa'});
 })();
 </script>
 <script src="kalendarz.js?v=15"></script>
