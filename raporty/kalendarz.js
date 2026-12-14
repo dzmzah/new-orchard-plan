@@ -9,7 +9,8 @@
     {od:'2026-11-02',url:'tydzien-5.html',nr:5,okres:'2–8 listopada 2026',sprzedaz:'221 €',reklama:'123 €',zdanie:'Tydzień po urodzinach: 5 zamówień tylko z marketplace’ów (506 €, po zwrotach 221 €), sklep internetowy 0. Przygotowania do Green Week.'},
     {od:'2026-11-09',url:'tydzien-6.html',nr:6,okres:'9–15 listopada 2026',sprzedaz:'399 €',reklama:'236 €',zdanie:'Same akcesoria: 9 zamówień za 554 € (po zwrotach 399 €, rok temu 400 €), 0 par butów. Reklama bez zakupu wyłączona, start early access i gotowa kampania Green Week.'},
     {od:'2026-11-16',url:'tydzien-7.html',nr:7,okres:'16–22 listopada 2026',sprzedaz:'1 902 €',reklama:'140 €',zdanie:'15 zamówień za 1 902 € + hurt Faire, 7 par butów. Start Green Week 22.11: 824 € w jeden dzień.'},
-    {od:'2026-11-30',url:'tydzien-8.html',nr:8,okres:'30 listopada – 6 grudnia 2026',sprzedaz:'4 210 €',reklama:'17 €',zdanie:'16 zamówień za 4 210 € (rok temu 2 326 €). Koniec Green Week, potem 3 083 € w pełnych cenach, w tym 7 par w jednym zamówieniu. Meta wyłączona.'}
+    {od:'2026-11-30',url:'tydzien-8.html',nr:8,okres:'30 listopada – 6 grudnia 2026',sprzedaz:'4 210 €',reklama:'17 €',zdanie:'16 zamówień za 4 210 € (rok temu 2 326 €). Koniec Green Week, potem 3 083 € w pełnych cenach, w tym 7 par w jednym zamówieniu. Meta wyłączona.'},
+    {od:'2026-12-07',url:'tydzien-9.html',nr:9,okres:'7–13 grudnia 2026',sprzedaz:'5 310 €',reklama:'280 €',zdanie:'37 zamówień za 5 310 € (rok temu 1 528 €), ze sklepu 2 937 €. Short Caramel 7 par. Beat Santa −25 % na akcesoria i Vegan Gift Guide; reklama Meta bez zakupu.'}
   ];
   var MIES=['Styczeń','Luty','Marzec','Kwiecień','Maj','Czerwiec','Lipiec','Sierpień','Wrzesień','Październik','Listopad','Grudzień'];
   var el=document.getElementById('kalendarz');if(!el)return;

@@ -1,0 +1,291 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<title>New Orchard · raport 7–13.12</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="../favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#2c4d23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--tlo:#f4f2ec;--karta:#fff;--tekst:#1c1b18;--cichy:#7b766c;--akcent:#3c5a46;--zielen:#2c4d23;--ramka:#e3dfd5;--jasny:#e8eee5;--rok:#c9c3b6;--zm:#b4552e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--tlo);color:var(--tekst);font:16px/1.55 'Figtree',-apple-system,'Segoe UI',Roboto,sans-serif}
+h1,h2,h3,.liczba,.zak,.marka{font-family:'Jost','Figtree',-apple-system,'Segoe UI',sans-serif}
+.belka{background:var(--zielen);color:#fff}
+.belkaW{max-width:980px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;gap:14px}
+.belka img{width:34px;height:30px;object-fit:contain}
+.marka{font-size:15px;letter-spacing:.22em;font-weight:500}
+.belkaPod{font-size:12px;color:rgba(255,255,255,.72);display:block;margin-top:3px;letter-spacing:.04em}
+.wroc{margin-left:auto;color:#fff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:6px 14px;white-space:nowrap}
+.wroc:hover{background:rgba(255,255,255,.12)}
+main{max-width:980px;margin:0 auto;padding:30px 22px 70px}
+.etyk{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cichy)}
+h1{font-size:clamp(28px,5vw,40px);font-weight:400;margin:6px 0 10px;letter-spacing:-.01em}
+.lead{font-size:18px;color:#3d3a34;max-width:720px;margin:0 0 30px}
+h2{font-size:24px;font-weight:400;margin:52px 0 6px}
+.pod{color:var(--cichy);margin:0 0 18px;font-size:15px}
+.karta{background:var(--karta);border:1px solid var(--ramka);border-radius:14px;padding:22px}
+.kafle{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kafel{background:var(--karta);border:1px solid var(--ramka);border-radius:14px;padding:18px 18px 16px}
+.kafel .liczba{font-size:32px;font-weight:500;color:var(--zielen);line-height:1.1}
+.kafel .co{font-size:14px;margin-top:6px}
+.kafel .male{font-size:13px;color:var(--cichy);margin-top:4px}
+.kafel.mocny{background:var(--zielen);border-color:var(--zielen);color:#fff}
+.kafel.mocny .liczba{color:#fff}.kafel.mocny .male{color:rgba(255,255,255,.75)}
+.rr{display:grid;grid-template-columns:1fr;gap:14px}
+.rrW{display:grid;grid-template-columns:190px 1fr;gap:6px 14px;align-items:center}
+.rrW .nz{font-size:14px}
+.pas{display:flex;align-items:center;gap:8px;font-size:13px}
+.pas i{display:block;height:14px;border-radius:7px}
+.pas.teraz i{background:var(--akcent)}.pas.rok i{background:var(--rok)}
+.pas b{font-weight:600}
+.legenda{display:flex;gap:18px;font-size:13px;color:var(--cichy);margin-top:14px;flex-wrap:wrap}
+.legenda span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--akcent)}
+.legenda span.r::before{background:var(--rok)}
+.wykres{width:100%;overflow-x:auto}
+.wykres svg{display:block;width:100%;min-width:520px;height:auto}
+.dni{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.dzien{background:var(--karta);border:1px solid var(--ramka);border-radius:14px;padding:16px 18px}
+.dzien h3{font-size:16px;font-weight:500;margin:0 0 8px;color:var(--zielen)}
+.dzien ul{margin:0;padding-left:18px;font-size:14.5px}.dzien li{margin:3px 0}
+.tab{width:100%;border-collapse:collapse;font-size:14.5px}
+.tab th{text-align:left;font-weight:500;color:var(--cichy);font-size:12.5px;letter-spacing:.04em;padding:8px 10px;border-bottom:1px solid var(--ramka)}
+.tab td{padding:10px;border-bottom:1px solid #efece5;vertical-align:top}
+.tab td.l{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tab tr:last-child td{border-bottom:0}
+.tabW{overflow-x:auto}
+.znaczek{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:10px;background:var(--jasny);color:var(--zielen);margin-left:6px;white-space:nowrap}
+.znaczek.dobry{background:var(--zielen);color:#fff}
+.siatka{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.post{background:var(--karta);border:1px solid var(--ramka);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.post img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#ddd}
+.post .opis{padding:10px 12px 12px;font-size:13px}
+.post .opis b{display:block;font-size:13.5px;margin-bottom:2px}
+.post .st{color:var(--cichy);font-size:12.5px;margin-top:4px}
+.post:hover{border-color:var(--akcent)}
+.uwaga{background:#fbf6ea;border:1px solid #eadfc4;border-radius:14px;padding:18px 20px;font-size:15px}
+.uwaga b{color:#7a5a1c}
+.prop{counter-reset:p;display:grid;gap:12px}
+.prop .karta{position:relative;padding-left:62px}
+.prop .karta::before{counter-increment:p;content:counter(p);position:absolute;left:20px;top:20px;width:28px;height:28px;border-radius:50%;background:var(--zielen);color:#fff;font:500 15px/28px 'Jost',sans-serif;text-align:center}
+.prop h3{margin:0 0 4px;font-size:17px;font-weight:500}
+.prop p{margin:0;font-size:15px;color:#3d3a34}
+.lista{display:grid;gap:8px}
+.lista a{display:flex;justify-content:space-between;gap:12px;background:var(--karta);border:1px solid var(--ramka);border-radius:12px;padding:12px 16px;text-decoration:none;color:inherit;font-size:15px}
+.lista a span{color:var(--cichy);font-size:13px}
+.zam{display:grid;gap:8px}
+.zw{display:grid;grid-template-columns:150px 1fr auto;gap:10px 16px;align-items:center;background:var(--karta);border:1px solid var(--ramka);border-radius:12px;padding:10px 14px}
+.zw .kto{font-size:13px;color:var(--cichy);line-height:1.35}.zw .kto b{display:block;color:var(--tekst);font-size:14px;font-weight:600}
+.zw .rz{display:flex;flex-wrap:wrap;gap:6px}
+.zw .rz span{display:inline-flex;align-items:center;gap:6px;background:#f7f5f0;border-radius:8px;padding:3px 8px 3px 3px;font-size:12.5px;line-height:1.2}
+.zw .rz img{width:34px;height:34px;border-radius:6px;object-fit:cover;background:#eee}
+.zw .kw{font:500 17px 'Jost',sans-serif;color:var(--zielen);white-space:nowrap;text-align:right}
+.zw .kw small{display:block;font:400 11.5px 'Figtree',sans-serif;color:var(--cichy)}
+@media (max-width:760px){.zw{grid-template-columns:1fr auto}.zw .rz{grid-column:1/-1;grid-row:2}}.stopka{margin-top:50px;font-size:13px;color:var(--cichy)}
+@media (max-width:760px){.kafle{grid-template-columns:repeat(2,1fr)}.siatka{grid-template-columns:repeat(2,1fr)}.rrW{grid-template-columns:1fr}.rrW .nz{margin-top:8px;font-weight:500}}
+@media (max-width:420px){main{padding:24px 16px 60px}.belkaW{padding:13px 16px}.kafel .liczba{font-size:26px}.prop .karta{padding-left:54px}.prop .karta::before{left:16px}}
+</style></head><body>
+<header class="belka"><div class="belkaW">
+  <img src="../logo-bialy.png" alt="New Orchard">
+  <div><span class="marka">NEW ORCHARD</span><span class="belkaPod">raporty tygodniowe</span></div>
+  <a class="wroc" href="../" id="wroc">&larr; wróć do planu</a>
+</div></header>
+
+<main>
+<span class="etyk">Raport tygodniowy · tydzień 9</span>
+<h1>7–13 grudnia 2026</h1>
+<div id="kalendarz" data-nr="9">
+</div>
+<p class="lead">Tydzień promocji Beat Santa (−25 % na wszystkie akcesoria od 8.12) i Vegan Gift Guide. 37 zamówień za 5 310 €, rok temu w tym tygodniu 1 528 € (14 zamówień). Ze sklepu internetowego 19 zamówień za 2 937 €. Najlepiej sprzedawał się Short Caramel: 7 par, w tym 3 po wejściu do outletu 12.12. Reklama Meta na akcesoria kosztowała 112 € i nie dała zakupu, Google PMax dał 1 zakup.</p>
+
+<div class="kafle">
+  <div class="kafel mocny"><div class="liczba">5 310 €</div><div class="co">zamówienia w tygodniu</div><div class="male">37 zam., w tym hurt Faire 479 USD<br>rok temu 1 528 € (14 zam.)</div></div>
+  <div class="kafel"><div class="liczba">2 937 €</div><div class="co">sklep internetowy</div><div class="male">19 zamówień<br>marketplace'y 1 894 € (17 zam.)</div></div>
+  <div class="kafel"><div class="liczba">280 €</div><div class="co">wydane na reklamę</div><div class="male">Google 168 € · Meta 112 €<br>rok temu 481 € (Meta)</div></div>
+  <div class="kafel"><div class="liczba">7 par</div><div class="co">Short Caramel</div><div class="male">13 par butów w tygodniu<br>3 Short Caramel po przecenie od 12.12</div></div>
+</div>
+
+<h2>Ten tydzień a rok temu</h2>
+<p class="pod">Ten sam tydzień w 2025 (8–14.12) kontra teraz. Sprzedaż: wszystkie zamówienia w Shopify (sklep + marketplace'y + hurt), przed zwrotami. Reklama: w 2026 Meta i Google, w 2025 tylko Meta.</p>
+<div class="karta">
+  <div class="rr" id="rr">
+</div>
+  <div class="legenda"><span>2026</span><span class="r">2025, ten sam tydzień</span></div>
+</div>
+
+<h2>Sprzedaż: tydzień, miesiąc, sezon</h2>
+<div class="karta tabW">
+<table class="tab">
+  <tr><th>Okres</th><th style="text-align:right">2026</th><th style="text-align:right">2025</th><th style="text-align:right">Zmiana</th></tr>
+  <tr><td>Tydzień 8 · 30.11–6.12<br><small style="color:var(--cichy)">szczegóły w <a href="tydzien-8.html">raporcie tygodnia 8</a></small></td><td class="l">4 210 €<br><small style="color:var(--cichy)">16 zam.</small></td><td class="l">2 326 €<br><small style="color:var(--cichy)">16 zam.</small></td><td class="l">+81 %</td></tr>
+  <tr><td>Ten tydzień 7–13.12<br><small style="color:var(--cichy)">Beat Santa −25 % na akcesoria od 8.12</small></td><td class="l"><b>5 310 €</b><br><small style="color:var(--cichy)">37 zam.</small></td><td class="l">1 528 €<br><small style="color:var(--cichy)">14 zam.</small></td><td class="l">+248 %</td></tr>
+  <tr><td>Grudzień do 13.12<br><small style="color:var(--cichy)">2025: 1–14.12</small></td><td class="l"><b>8 891 €</b><br><small style="color:var(--cichy)">46 zam.</small></td><td class="l">3 854 €<br><small style="color:var(--cichy)">30 zam.</small></td><td class="l">+131 %</td></tr>
+  <tr><td>Sezon od 1.09</td><td class="l"><b>33 788 €</b><br><small style="color:var(--cichy)">222 zam.</small></td><td class="l">19 235 €<br><small style="color:var(--cichy)">129 zam.</small></td><td class="l">+76 %</td></tr>
+  <tr><td>Cały grudzień 2025, dla porównania</td><td class="l">–</td><td class="l">6 984 €<br><small style="color:var(--cichy)">54 zam.</small></td><td class="l"></td></tr>
+</table>
+</div>
+
+<h2>Sprzedaż tydzień po tygodniu</h2>
+<p class="pod">Ostatnie 6 tygodni, wszystkie zamówienia w Shopify, bez anulowanych.</p>
+<div class="karta wykres" id="w1">
+</div>
+
+<h3 style="font-weight:400;font-size:19px;margin:28px 0 6px">Co kupiono</h3>
+<p class="pod">19 zamówień ze sklepu internetowego (2 937 €), 17 z marketplace'ów (1 894 €), 1 zamówienie hurtowe Faire (479 USD).</p>
+<div class="zam">
+  <div class="zw"><div class="kto"><b>Faire · 7.12</b>Holandia · hurt Faire</div><div class="rz"><span><img src="img/p_14904864211320.jpg" alt="">3× Rękawiczki Blue</span><span><img src="img/p_14978592866680.jpg" alt="">3× Rękawiczki Brown</span><span><img src="img/p_14978595946872.jpg" alt="">3× Rękawiczki Cinnamon</span><span><img src="img/p_14978596667768.jpg" alt="">3× Rękawiczki Navy</span><span><img src="img/p_14904874959224.jpg" alt="">3× Rękawiczki Red</span></div><div class="kw">479 USD<small>hurt</small></div></div>
+  <div class="zw"><div class="kto"><b>#1667 · 7.12</b>Finlandia · sklep</div><div class="rz"><span><img src="img/p_14904814403960.jpg" alt="">Czapka Deep Green</span></div><div class="kw">64 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1668 · 7.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904874172792.jpg" alt="">Rękawiczki Khaki</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1666 · 7.12</b>Austria · marketplace</div><div class="rz"><span><img src="img/p_14904873648504.jpg" alt="">Rękawiczki Black</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1662 · 7.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904873648504.jpg" alt="">Rękawiczki Black</span><span><img src="img/p_14904849990008.jpg" alt="">Szal z kapturem Black</span></div><div class="kw">157 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1669 · 7.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904873648504.jpg" alt="">Rękawiczki Black</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1670 · 7.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904874959224.jpg" alt="">Rękawiczki Red</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1671 · 7.12</b>Szwajcaria · sklep (Google)</div><div class="rz"><span><img src="img/p_14978586968440.jpg" alt="">Szal z kapturem Cinnamon</span><span><img src="img/p_14978596569464.jpg" alt="">Rękawiczki Yellow</span></div><div class="kw">171 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1672 · 7.12</b>Austria · marketplace</div><div class="rz"><span><img src="img/p_14904770560376.jpg" alt="">Medium Caramel</span></div><div class="kw">203 €<small>outlet −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1673 · 7.12</b>Austria · marketplace</div><div class="rz"><span><img src="img/p_14978592866680.jpg" alt="">Rękawiczki Brown</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1674 · 7.12</b>Niemcy · sklep</div><div class="rz"><span><img src="img/p_14904816566648.jpg" alt="">Czapka Black</span></div><div class="kw">59 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1675 · 8.12</b>Szwajcaria · sklep, kod powitalny</div><div class="rz"><span><img src="img/p_14904829608312.jpg" alt="">Short Black z kryształami</span><span><img src="img/p_14835552911736.jpg" alt="">Spray</span></div><div class="kw">273 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1676 · 8.12</b>Luksemburg · sklep</div><div class="rz"><span><img src="img/p_14904738808184.jpg" alt="">Short Caramel</span><span><img src="img/p_14904824725880.jpg" alt="">Wkładka biała</span><span><img src="img/p_14835552911736.jpg" alt="">Spray</span></div><div class="kw">284 €<small>buty pełna cena, akcesoria −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1677 · 8.12</b>Niemcy · sklep (Ecosia)</div><div class="rz"><span><img src="img/p_14978592866680.jpg" alt="">Rękawiczki Brown</span></div><div class="kw">54 €<small>Beat Santa −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1678 · 9.12</b>Szwajcaria · sklep</div><div class="rz"><span><img src="img/p_14904874959224.jpg" alt="">Rękawiczki Red</span></div><div class="kw">58 €<small>Beat Santa −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1679 · 9.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904871649656.jpg" alt="">Rękawiczki Beige</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1680 · 9.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904873648504.jpg" alt="">Rękawiczki Black</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1681 · 10.12</b>USA · marketplace</div><div class="rz"><span><img src="img/p_14904735007096.jpg" alt="">Long Black</span></div><div class="kw">238 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1682 · 10.12</b>Włochy · marketplace</div><div class="rz"><span><img src="img/p_14904738808184.jpg" alt="">Short Caramel</span></div><div class="kw">254 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1683 · 10.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904864211320.jpg" alt="">Rękawiczki Blue</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1684 · 10.12</b>Niemcy · sklep, kod powitalny</div><div class="rz"><span><img src="img/p_14904738808184.jpg" alt="">Short Caramel</span></div><div class="kw">225 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1685 · 10.12</b>Szwajcaria · sklep (Google)</div><div class="rz"><span><img src="img/p_14904871649656.jpg" alt="">Rękawiczki Beige</span></div><div class="kw">58 €<small>Beat Santa −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1686 · 10.12</b>Wielka Brytania · sklep</div><div class="rz"><span><img src="img/p_14904738808184.jpg" alt="">Short Caramel</span></div><div class="kw">257 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1687 · 11.12</b>Niemcy · sklep</div><div class="rz"><span><img src="img/p_14978596569464.jpg" alt="">Rękawiczki Yellow</span></div><div class="kw">54 €<small>Beat Santa −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1688 · 11.12</b>Niemcy · sklep</div><div class="rz"><span><img src="img/p_14904733794680.jpg" alt="">Long Beige</span></div><div class="kw">289 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1689 · 12.12</b>Wielka Brytania · marketplace</div><div class="rz"><span><img src="img/p_14904770560376.jpg" alt="">Medium Caramel</span></div><div class="kw">165 €<small>outlet</small></div></div>
+  <div class="zw"><div class="kto"><b>#1690 · 12.12</b>Niemcy · sklep (Google), kod powitalny</div><div class="rz"><span><img src="img/p_14904770560376.jpg" alt="">Medium Caramel</span></div><div class="kw">185 €<small>outlet −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1691 · 12.12</b>Niemcy · sklep</div><div class="rz"><span><img src="img/p_14904824594808.jpg" alt="">Wkładka czarna</span></div><div class="kw">25 €<small>Beat Santa −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1692 · 12.12</b>Niemcy · sklep, 2 pary w jednym zamówieniu</div><div class="rz"><span><img src="img/p_14904738808184.jpg" alt="">2× Short Caramel</span><span><img src="img/p_14904824725880.jpg" alt="">2 wkładki białe</span></div><div class="kw">398 €<small>outlet −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1693 · 12.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904874959224.jpg" alt="">Rękawiczki Red</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1694 · 13.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904873648504.jpg" alt="">Rękawiczki Black</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1695 · 13.12</b>Niemcy · sklep, z reklamy Google (PMax)</div><div class="rz"><span><img src="img/p_14904738808184.jpg" alt="">Short Caramel</span></div><div class="kw">189 €<small>outlet −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1696 · 13.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904824594808.jpg" alt="">6 wkładek czarnych</span></div><div class="kw">128 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1697 · 13.12</b>Niemcy · marketplace</div><div class="rz"><span><img src="img/p_14904874959224.jpg" alt="">Rękawiczki Red</span></div><div class="kw">68 €<small>pełna cena</small></div></div>
+  <div class="zw"><div class="kto"><b>#1698 · 13.12</b>Niemcy · sklep</div><div class="rz"><span><img src="img/p_14904816566648.jpg" alt="">Czapka Black</span></div><div class="kw">47 €<small>Beat Santa −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1699 · 13.12</b>Niemcy · sklep (Google)</div><div class="rz"><span><img src="img/p_14904848712056.jpg" alt="">Szal z kapturem Red</span></div><div class="kw">77 €<small>Beat Santa −25 %</small></div></div>
+  <div class="zw"><div class="kto"><b>#1700 · 13.12</b>Szwajcaria · sklep, mail o porzuconym koszyku</div><div class="rz"><span><img src="img/p_14979876880760.jpg" alt="">Spódnica Black</span></div><div class="kw">171 €<small>pełna cena</small></div></div>
+</div>
+<p class="pod" style="margin-top:12px">Wnioski: Short Caramel to hit tygodnia, 4 pary w pełnej cenie jeszcze przed outletem i 3 po przecenie od 12.12. Rękawiczki: 17 par detalicznie i 15 w hurcie Faire. Promocja −25 % na akcesoria działa w sklepie: 9 zamówień z przecenionymi akcesoriami, ale żadne nie przyszło z reklamy Meta.</p>
+
+<h2>Co zrobiliśmy</h2>
+<div class="dni">
+  <div class="dzien"><h3>Pon 7.12</h3><ul><li>Promocja Beat Santa przygotowana: −25 % na wszystkie akcesoria 8–16.12, także na już przecenione (od ceny regularnej), torby zostają −50 %</li><li>Slajd Beat Santa na stronie głównej, włącza się sam 8.12 i wyłącza 17.12</li><li>Kreacje z Twojego folderu przerobione na −25 % i daty 8–16.12</li><li>Vegan Gift Guide: pierwsza wersja, 9 slajdów, 33 produkty, szkic podstrony</li><li>Relacje Rebecca &amp; Roxy (7 klatek z oznaczeniem)</li><li>Karuzela torby −50 %</li><li>Giveaway z Vegan the Sticker: 4 slajdy i relacja</li></ul></div>
+  <div class="dzien"><h3>Wt 8.12</h3><ul><li>Start Beat Santa: slajd na stronie, relacja −25 %</li><li>Reklama Meta Beat Santa: remarketing DE+AT, 3 kreacje, do 16.12</li><li>Google: włączona kampania PMax „Alle Produkte” DE do 17.12</li><li>Gift guide po Twoich poprawkach: 42 produkty, zestaw naklejek, obroże Warsaw Dog, Adopt Don't Shop</li><li>Naklejki Vegan the Sticker dodane w sklepie jako szkic, czekają na cenę i stan</li><li>18:10 rolka z szortami STORY na IG, TikTok i YouTube</li></ul></div>
+  <div class="dzien"><h3>Śr 9.12</h3><ul><li>Podstrona „The Vegan Gift Guide 2026” opublikowana</li><li>Giveaway z Vegan the Sticker: wspólny post na IG i FB, relacja z oznaczeniem</li><li>Karuzela gift guide z oznaczeniami 29 marek i relacje z gift guide</li><li>Link w bio: gift guide i zapis na newsletter zamiast Blickfang</li><li>Karuzela kapturki i rękawiczki −25 %</li><li>Newsletter Santa + Gift Guide: test do Ciebie, po Twoim ok zaplanowany</li></ul></div>
+  <div class="dzien"><h3>Czw 10.12</h3><ul><li>8:00 newsletter Santa + Gift Guide EN i DE (bez Szwajcarii)</li><li>18:30 karuzela Medium Blue i Grey w śniegu</li></ul></div>
+  <div class="dzien"><h3>Pt 11.12</h3><ul><li>Relacja gift guide: 7 klatek z muzyką i 20 oznaczeniami marek z Twojej listy</li><li>TikTok 12–16.12 zaplanowany z muzyką z komercyjnej biblioteki TikToka (FAMILY, Santa 1, Santa 2, STORY szorty, ostatni dzień −25 %)</li></ul></div>
+  <div class="dzien"><h3>Sob–Ndz 12–13.12</h3><ul><li>Short Caramel w outlecie: 179,25 € zamiast 239 € (−25 %, jak Medium Caramel), szare modele −30 %</li><li>18:10 rolka FAMILY z szortami na IG</li><li>Rolka Santa 2 zaplanowana na IG 14.12</li></ul></div>
+</div>
+
+<h2>Reklamy</h2>
+<div class="karta tabW">
+<table class="tab">
+  <tr><th>Kampania</th><th style="text-align:right">Wydane</th><th style="text-align:right">Kliknięcia</th><th style="text-align:right">Koszyki</th><th style="text-align:right">Zakupy</th></tr>
+  <tr><td>Meta · Beat Santa −25 % akcesoria, remarketing DE+AT (od 8.12)</td><td class="l">112 €</td><td class="l">52</td><td class="l">1</td><td class="l">0</td></tr>
+  <tr><td>Google · PMax „Alle Produkte” DE (od 8.12, do 17.12) <span class="znaczek dobry">zakup</span></td><td class="l">157 €</td><td class="l">215</td><td class="l">1</td><td class="l">1 (179 €)</td></tr>
+  <tr><td>Google · Brand S0 DE (2 €/dzień)</td><td class="l">11 €</td><td class="l">22</td><td class="l">0</td><td class="l">0</td></tr>
+  <tr><td>Google · Search frazy prezentowe DE i EN <span class="znaczek">wstrzymane od 6.12</span></td><td class="l">0 €</td><td class="l">–</td><td class="l">–</td><td class="l">–</td></tr>
+</table>
+</div>
+<p class="pod" style="margin-top:12px">Razem 280 €. Rok temu w tym tygodniu Meta kosztowała 481 € i dała 2 zakupy (408 €). Reklama Beat Santa: 2 716 wyświetleń, 52 kliknięcia, 45 wejść na stronę, 2 koszyki według Google Analytics, 0 zakupów. PMax dał zakup Short Caramel 13.12 (#1695). Budżet grudnia 500 €: wydane 303 € (Google ok. 191 €, Meta 112 €, stan 14.12 rano), zostało 197 €.</p>
+<h3 style="font-weight:400;font-size:19px;margin:28px 0 12px">Reklamy tygodnia</h3>
+<div class="siatka">
+  <div class="post"><img src="img/ad_120250515072490527.jpg" alt="" loading="lazy" style="aspect-ratio:1/1"><div class="opis"><b>Beat Santa DE · Sei Santas kleiner Helfer</b>1 koszyk<div class="st">39 kliknięć · 75 €</div></div></div>
+  <div class="post"><img src="img/ad_120250515071900527.jpg" alt="" loading="lazy" style="aspect-ratio:1/1"><div class="opis"><b>Beat Santa DE · Kleine Geschenke</b>0 koszyków<div class="st">11 kliknięć · 26 €</div></div></div>
+  <div class="post"><img src="img/ad_120250515072690527.jpg" alt="" loading="lazy" style="aspect-ratio:1/1"><div class="opis"><b>Beat Santa DE · Schlag den Weihnachtsmann</b>0 koszyków<div class="st">2 kliknięcia · 10 €</div></div></div>
+</div>
+
+<h2>Instagram</h2>
+<p class="pod">Konto dotarło do 7 718 osób (tydzień wcześniej 689), 787 wizyt profilu, 58 kliknięć w link, 9 837 obserwujących (+140). Najlepiej giveaway z Vegan the Sticker: zasięg 779, 181 komentarzy, 276 udostępnień, i gift guide: zasięg 699, 17 zapisań. Relacje: Rebecca &amp; Roxy 7.12, Beat Santa 8.12, giveaway i gift guide 9.12, gift guide z muzyką 11.12.</p>
+<div class="siatka">
+  <a class="post" href="https://www.instagram.com/p/DgqGMisDsw4/" target="_blank" rel="noopener"><img src="img/ig_18101803508670728.jpg" alt="" loading="lazy"><div class="opis"><b>7.12 · Torby −50 %</b><div class="st">karuzela · zasięg 193 · ♥ 13</div></div></a>
+  <a class="post" href="https://www.instagram.com/reel/Dgsghr2iLfT/" target="_blank" rel="noopener"><img src="img/ig_18123551287766430.jpg" alt="" loading="lazy"><div class="opis"><b>8.12 · Szorty STORY</b><div class="st">rolka · 289 wyświetleń · ♥ 10</div></div></a>
+  <a class="post" href="https://www.instagram.com/p/DgtKB75lDpl/" target="_blank" rel="noopener"><img src="img/ig_18019540154968343.jpg" alt="" loading="lazy"><div class="opis"><b>9.12 · Giveaway z Vegan the Sticker</b><div class="st">karuzela · zasięg 779 · ♥ 136 · 181 komentarzy</div></div></a>
+  <a class="post" href="https://www.instagram.com/p/DguSD6SoSPh/" target="_blank" rel="noopener"><img src="img/ig_17959289448273512.jpg" alt="" loading="lazy"><div class="opis"><b>9.12 · The Vegan Gift Guide</b><div class="st">karuzela · zasięg 699 · ♥ 50</div></div></a>
+  <a class="post" href="https://www.instagram.com/p/Dgu2vbZFMt1/" target="_blank" rel="noopener"><img src="img/ig_18131863691485037.jpg" alt="" loading="lazy"><div class="opis"><b>9.12 · Kapturki −25 %</b><div class="st">karuzela · zasięg 246 · ♥ 10</div></div></a>
+  <a class="post" href="https://www.instagram.com/p/DgxsbIfFNu6/" target="_blank" rel="noopener"><img src="img/ig_18118220590856279.jpg" alt="" loading="lazy"><div class="opis"><b>10.12 · Medium w śniegu</b><div class="st">karuzela · zasięg 227 · ♥ 12</div></div></a>
+  <a class="post" href="https://www.instagram.com/reel/Dg2ztDJBNKE/" target="_blank" rel="noopener"><img src="img/ig_18091815674294339.jpg" alt="" loading="lazy"><div class="opis"><b>12.12 · Szorty FAMILY</b><div class="st">rolka · 295 wyświetleń · ♥ 11</div></div></a>
+</div>
+
+<h2>Maile</h2>
+<div class="karta tabW">
+<table class="tab">
+  <tr><th>Mail</th><th style="text-align:right">Wysłane</th><th style="text-align:right">Otwarte</th><th style="text-align:right">Kliknięte</th><th style="text-align:right">Zamówienia</th></tr>
+  <tr><td>10.12 Santa + Gift Guide EN</td><td class="l">953</td><td class="l">34 %</td><td class="l">16 (1,7 %)</td><td class="l">0</td></tr>
+  <tr><td>10.12 Santa + Gift Guide DE</td><td class="l">114</td><td class="l">27 %</td><td class="l">1</td><td class="l">0</td></tr>
+  <tr><td>Automaty (powitanie, koszyk, powroty, podziękowanie)</td><td class="l">98</td><td class="l">48 %</td><td class="l">3</td><td class="l">5 (907 €)</td></tr>
+</table>
+</div>
+<p class="pod" style="margin-top:12px">Po mailu EN 13 osób wypisało się z listy (1,4 %), po DE 1. Z maila 16 wejść na stronę i 1 koszyk według Google Analytics. Rok temu prezentownik Vol2 (13.12.2025): 542 odbiorców, 41 % otwarć, 0 zamówień.</p>
+
+<h2>Uczciwie: co nie działa i czego jeszcze nie wiemy</h2>
+<div class="uwaga">
+<b>Reklama akcesoriów nie sprzedaje.</b> Beat Santa w Meta: 112 €, 52 kliknięcia, 1 koszyk, 0 zakupów. Tak samo było rok temu: reklamy akcesoriów w grudniu 2025 kosztowały 335 € i nie dały zakupu. Akcesoria z rabatem sprzedają się w sklepie (9 zamówień), ale nie z tej reklamy.<br><br>
+<b>Newsletter 10.12 bez zamówień</b> i z 13 wypisaniami po wersji EN.<br><br>
+<b>W sumie 5 310 € jest zamówienie hurtowe Faire</b> (479 USD, liczone 1:1). Bez niego tydzień to ok. 4 830 €. Liczby z 2025 są z naszego zestawienia sezonu 2025/26 (sprzedaż z wysyłką).<br><br>
+<b>Google Analytics widzi 9 z 19 zamówień ze sklepu</b>, dlatego sprzedaż liczymy z Shopify, a źródło wizyty podajemy tylko tam, gdzie Shopify je zapisał.<br><br>
+<b>Short Caramel 12.12:</b> źle odczytaliśmy Twoją wiadomość i przez ok. 15 minut oba modele Caramel miały −30 % zamiast −25 %. Ceny przywrócone tego samego dnia.</div>
+
+<h2>Nasze propozycje na spotkanie 14.12</h2>
+<div class="prop">
+  <div class="karta"><h3>Wyłączyć reklamę Meta Beat Santa</h3><p>112 € i 0 zakupów, tak jak reklamy akcesoriów w grudniu 2025 (335 €, 0 zakupów). Nie wydajemy reszty do 16.12.</p></div>
+  <div class="karta"><h3>Google PMax do 17.12, jak w planie</h3><p>157 €, 1 zakup (179 €). Wyłączamy 17.12 rano.</p></div>
+  <div class="karta"><h3>Veganuary od 29.12: −30 % na buty</h3><p>To sprzedało w styczniu 2026: 8 511 € w akcji 29.12–1.02. Start 29.12: slajd na stronie, podstrona, mail do całej bazy, rolka.</p></div>
+</div>
+
+<h2>Wszystkie raporty</h2>
+<div class="lista">
+<a href="#"><b>Tydzień 9 · 7–13.12.2026</b><span>ten raport</span></a>
+<a href="tydzien-8.html"><b>Tydzień 8 · 30.11–6.12.2026</b><span>otwórz</span></a>
+<a href="green-week-2026.html"><b>Raport Green Week · 22.11–1.12.2026</b><span>otwórz</span></a>
+<a href="tydzien-7.html"><b>Tydzień 7 · 16–22.11.2026</b><span>otwórz</span></a>
+<a href="tydzien-6.html"><b>Tydzień 6 · 9–15.11.2026</b><span>otwórz</span></a>
+<a href="./"><b>Wszystkie raporty</b><span>kalendarz</span></a>
+</div>
+
+<p class="stopka">Dane: Shopify, Meta Ads, Google Analytics (koszt Google Ads), Klaviyo, Instagram. Stan na 14.12.2026, 10:00. Przygotowanie: ZOVU.</p>
+</main>
+
+
+<script>
+(function(){
+  // powrót: do panelu, z którego przyszedł użytkownik
+  try{ if(document.referrer && /\/zovu\/?/.test(new URL(document.referrer).pathname)) document.getElementById('wroc').href='../zovu/'; }catch(e){}
+
+  function f(n){var s=String(n).split('.');return s[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(s[1]?','+s[1]:'')}
+
+  // rok do roku
+  var rr=[['Sprzedaż w tygodniu',5310,1528,' €'],['Zamówienia',37,14,''],['Wydane na reklamę',280,481,' €','2026 Meta + Google, 2025 Meta'],['Kliknięcia w reklamy',289,510,'']];
+  var h='';
+  rr.forEach(function(r){var mx=Math.max(r[1],r[2]);
+    h+='<div class="rrW"><div class="nz">'+r[0]+(r[4]?' <span style="color:var(--cichy);font-size:12px">('+r[4]+')</span>':'')+'</div><div>'+
+      '<div class="pas teraz"><i style="width:'+Math.max(2,r[1]/mx*78)+'%"></i><b>'+f(r[1])+r[3]+'</b></div>'+
+      '<div class="pas rok" style="margin-top:4px"><i style="width:'+Math.max(2,r[2]/mx*78)+'%"></i>'+f(r[2])+r[3]+'</div></div></div>';});
+  document.getElementById('rr').innerHTML=h;
+
+  function bary(el,dane,opt){
+    var W=900,H=300,pl=10,pr=10,pt=34,pb=46,n=dane.length,mx=Math.max.apply(0,dane.map(function(d){return d[1]}));
+    var bw=(W-pl-pr)/n,s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+opt.aria+'">';
+    s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+(H-pb)+'" y2="'+(H-pb)+'" stroke="#e3dfd5"/>';
+    dane.forEach(function(d,i){var bh=(H-pt-pb)*d[1]/mx,x=pl+i*bw+bw*0.18,w=bw*0.64,y=H-pb-bh,kol=d[2]?'#2c4d23':'#a9b8a3';
+      s+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+bh+'" rx="5" fill="'+kol+'"><title>'+d[0]+': '+f(d[1])+' €</title></rect>';
+      s+='<text x="'+(x+w/2)+'" y="'+(y-8)+'" text-anchor="middle" font-family="Figtree,sans-serif" font-size="'+(n>8?13:15)+'" fill="'+(d[2]?'#2c4d23':'#5d5a52')+'" font-weight="'+(d[2]?600:400)+'">'+f(d[1])+' €</text>';
+      s+='<text x="'+(x+w/2)+'" y="'+(H-pb+20)+'" text-anchor="middle" font-family="Figtree,sans-serif" font-size="'+(n>8?12:14)+'" fill="#7b766c">'+d[0]+'</text>';
+      if(d[3]) s+='<text x="'+(x+w/2)+'" y="'+(H-pb+37)+'" text-anchor="middle" font-family="Figtree,sans-serif" font-size="12" fill="#2c4d23" font-weight="600">'+d[3]+'</text>';
+    });
+    el.innerHTML=s+'</svg>';
+  }
+  bary(document.getElementById('w1'),[['2–8.11',636],['9–15.11',732],['16–22.11',3551],['23–29.11',9658,0,'Green Week'],['30.11–6.12',4210],['7–13.12',5310,1,'ten tydzień']],{aria:'Sprzedaż tygodniowa'});
+})();
+</script>
+<script src="kalendarz.js?v=17"></script>
+</body></html>
