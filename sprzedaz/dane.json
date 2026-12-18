@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-18T06:34:38.107Z",
+ "aktualizacja": "2026-12-18T13:52:05.781Z",
  "start": "2026-10-21",
  "zamowienia": [
   {
@@ -2219,7 +2219,7 @@
    "nr": "#1618",
    "data": "2026-11-28T12:15:44Z",
    "kwota": 295.8,
-   "zwrot": 0,
+   "zwrot": 143.4,
    "anulowane": false,
    "kraj": "DE",
    "kody": [],
@@ -4207,8 +4207,8 @@
    "nr": "#1714",
    "data": "2026-12-17T15:32:07Z",
    "kwota": 68,
-   "zwrot": 0,
-   "anulowane": false,
+   "zwrot": 68,
+   "anulowane": true,
    "kraj": "DE",
    "kody": [],
    "towary": [
@@ -4244,6 +4244,86 @@
    "ankieta": "Google",
    "mp": "",
    "klaviyo": "Mail powitalny"
+  },
+  {
+   "id": "13512906572152",
+   "nr": "#1716",
+   "data": "2026-12-18T10:03:19Z",
+   "kwota": 68,
+   "zwrot": 0,
+   "anulowane": false,
+   "kraj": "DE",
+   "kody": [],
+   "towary": [
+    "Winter Vegan Gloves (Schwarz)"
+   ],
+   "zrodlo": "",
+   "utm_source": "",
+   "utm_medium": "",
+   "utm_campaign": "",
+   "src": "",
+   "ankieta": "",
+   "mp": "Avocadostore"
+  },
+  {
+   "id": "13512975581560",
+   "nr": "#1717",
+   "data": "2026-12-18T10:16:24Z",
+   "kwota": 68,
+   "zwrot": 0,
+   "anulowane": false,
+   "kraj": "DE",
+   "kody": [],
+   "towary": [
+    "Winter Vegan Gloves (Braun)"
+   ],
+   "zrodlo": "",
+   "utm_source": "",
+   "utm_medium": "",
+   "utm_campaign": "",
+   "src": "",
+   "ankieta": "",
+   "mp": "Avocadostore"
+  },
+  {
+   "id": "13513036431736",
+   "nr": "#1718",
+   "data": "2026-12-18T10:29:20Z",
+   "kwota": 58.9,
+   "zwrot": 0,
+   "anulowane": false,
+   "kraj": "DE",
+   "kody": [],
+   "towary": [
+    "Beanie Green"
+   ],
+   "zrodlo": "Google",
+   "utm_source": "google",
+   "utm_medium": "cpc",
+   "utm_campaign": "brand-de",
+   "src": "google | gclid |  |  | ",
+   "ankieta": "",
+   "mp": ""
+  },
+  {
+   "id": "13513617441144",
+   "nr": "#1719",
+   "data": "2026-12-18T12:30:50Z",
+   "kwota": 28.9,
+   "zwrot": 0,
+   "anulowane": false,
+   "kraj": "DE",
+   "kody": [],
+   "towary": [
+    "Insole Faux Fur Black, White (45, Black)"
+   ],
+   "zrodlo": "",
+   "utm_source": "",
+   "utm_medium": "",
+   "utm_campaign": "",
+   "src": "",
+   "ankieta": "",
+   "mp": "Avocadostore"
   }
  ],
  "meta": [
@@ -4672,9 +4752,9 @@
   },
   {
    "dzien": "2026-12-18",
-   "wydatek": 6.37,
-   "wyswietlenia": 364,
-   "klikniecia": 2,
+   "wydatek": 14.15,
+   "wyswietlenia": 653,
+   "klikniecia": 3,
    "koszyki": 0,
    "zakupy": 0,
    "wartosc": 0
@@ -4787,7 +4867,7 @@
     "wyslano": "2026-11-22T07:00:00+00:00",
     "recipients": 819,
     "opens_unique": 326,
-    "clicks_unique": 24,
+    "clicks_unique": 25,
     "unsubscribes": 4,
     "conversions": 3,
     "conversion_value": 385.90001
@@ -4807,7 +4887,7 @@
     "wyslano": "2026-11-27T07:00:00+00:00",
     "recipients": 862,
     "opens_unique": 310,
-    "clicks_unique": 13,
+    "clicks_unique": 14,
     "unsubscribes": 6,
     "conversions": 2,
     "conversion_value": 360.14
@@ -4906,25 +4986,25 @@
   "flowy": [
    {
     "nazwa": "Welcome Series",
-    "recipients": 171,
+    "recipients": 173,
     "conversions": 17,
     "conversion_value": 2806.35002
    },
    {
     "nazwa": "Abandoned Cart Reminder",
-    "recipients": 99,
+    "recipients": 100,
     "conversions": 6,
     "conversion_value": 1193.53
    },
    {
     "nazwa": "Abandoned Checkout",
-    "recipients": 115,
+    "recipients": 116,
     "conversions": 8,
     "conversion_value": 978.20999
    },
    {
     "nazwa": "Customer Thank You - New vs. Returning",
-    "recipients": 184,
+    "recipients": 188,
     "conversions": 1,
     "conversion_value": 62.1
    },
@@ -5162,7 +5242,7 @@
      "addToCarts": 109,
      "checkouts": 43,
      "ecommercePurchases": 15,
-     "purchaseRevenue": 2522.476242,
+     "purchaseRevenue": 2522.4762419999997,
      "googleKoszt": 13.03,
      "googleKlik": 28
     },
@@ -5172,7 +5252,7 @@
      "addToCarts": 94,
      "checkouts": 43,
      "ecommercePurchases": 9,
-     "purchaseRevenue": 1360.7099999999998,
+     "purchaseRevenue": 1360.71,
      "googleKoszt": 63.63,
      "googleKlik": 150
     }
@@ -5205,7 +5285,7 @@
       "sesje": 374,
       "koszyki": 33,
       "zakupy": 5,
-      "przychod": 683.9900000000001
+      "przychod": 683.99
      }
     },
     {
@@ -5380,11 +5460,32 @@
    "nazwa": "Dziś",
    "od": "2026-12-18",
    "do": "2026-12-18",
-   "teraz": 0,
-   "zam": 0,
+   "teraz": 12.4,
+   "zam": 4,
    "rok_temu": 180.2,
    "zam_rok_temu": 1,
-   "produkty": [],
+   "produkty": [
+    {
+     "n": "Winter Vegan Gloves Brown",
+     "q": 1,
+     "s": 59
+    },
+    {
+     "n": "Insole Faux Fur Black",
+     "q": 1,
+     "s": 19.9
+    },
+    {
+     "n": "Beanie Green",
+     "q": 1,
+     "s": 49
+    },
+    {
+     "n": "Winter Vegan Gloves Black",
+     "q": 1,
+     "s": 59
+    }
+   ],
    "produkty_rok": [
     {
      "n": "Short Boots Caramel",
@@ -5392,7 +5493,13 @@
      "s": 160.3
     }
    ],
-   "kraje": [],
+   "kraje": [
+    {
+     "n": "Germany",
+     "z": 4,
+     "s": 12.4
+    }
+   ],
    "kraje_rok": [
     {
      "n": "United Kingdom",
@@ -5402,14 +5509,14 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 19,
-     "totalUsers": 19,
-     "addToCarts": 0,
-     "checkouts": 0,
-     "ecommercePurchases": 0,
-     "purchaseRevenue": 0,
-     "googleKoszt": 0,
-     "googleKlik": 0
+     "sessions": 53,
+     "totalUsers": 51,
+     "addToCarts": 1,
+     "checkouts": 1,
+     "ecommercePurchases": 1,
+     "purchaseRevenue": 49,
+     "googleKoszt": 1.39,
+     "googleKlik": 3
     },
     "rok": {
      "sessions": 198,
@@ -5425,14 +5532,14 @@
    "ga4_kanaly": [
     {
      "n": "Direct",
-     "rok": {
-      "sesje": 30,
+     "teraz": {
+      "sesje": 32,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
      },
-     "teraz": {
-      "sesje": 12,
+     "rok": {
+      "sesje": 30,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5447,7 +5554,7 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 4,
+      "sesje": 13,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5462,7 +5569,52 @@
       "przychod": 180.2
      },
      "teraz": {
-      "sesje": 4,
+      "sesje": 10,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     }
+    },
+    {
+     "n": "Organic Social",
+     "rok": {
+      "sesje": 12,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     },
+     "teraz": {
+      "sesje": 2,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     }
+    },
+    {
+     "n": "AI Assistant",
+     "teraz": {
+      "sesje": 2,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     },
+     "rok": {
+      "sesje": 0,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     }
+    },
+    {
+     "n": "Referral",
+     "teraz": {
+      "sesje": 2,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     },
+     "rok": {
+      "sesje": 0,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5484,29 +5636,29 @@
      }
     },
     {
-     "n": "Referral",
-     "teraz": {
-      "sesje": 1,
+     "n": "Organic Shopping",
+     "rok": {
+      "sesje": 3,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
      },
-     "rok": {
-      "sesje": 0,
+     "teraz": {
+      "sesje": 1,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
      }
     },
     {
-     "n": "Organic Social",
-     "rok": {
-      "sesje": 12,
-      "koszyki": 0,
-      "zakupy": 0,
-      "przychod": 0
-     },
+     "n": "Paid Search",
      "teraz": {
+      "sesje": 1,
+      "koszyki": 1,
+      "zakupy": 1,
+      "przychod": 49
+     },
+     "rok": {
       "sesje": 0,
       "koszyki": 0,
       "zakupy": 0,
@@ -5542,21 +5694,6 @@
       "zakupy": 0,
       "przychod": 0
      }
-    },
-    {
-     "n": "Organic Shopping",
-     "rok": {
-      "sesje": 3,
-      "koszyki": 0,
-      "zakupy": 0,
-      "przychod": 0
-     },
-     "teraz": {
-      "sesje": 0,
-      "koszyki": 0,
-      "zakupy": 0,
-      "przychod": 0
-     }
     }
    ]
   },
@@ -5565,15 +5702,15 @@
    "nazwa": "Ostatnie 7 dni",
    "od": "2026-12-12",
    "do": "2026-12-18",
-   "teraz": 2970.34,
-   "zam": 27,
+   "teraz": 2982.74,
+   "zam": 31,
    "rok_temu": 1050.87,
    "zam_rok_temu": 10,
    "produkty": [
     {
      "n": "Insole Faux Fur Black",
-     "q": 7,
-     "s": 134.33
+     "q": 8,
+     "s": 154.23
     },
     {
      "n": "Short Boots Caramel",
@@ -5581,19 +5718,14 @@
      "s": 878.33
     },
     {
-     "n": "Winter Vegan Gloves Beige",
-     "q": 3,
-     "s": 162.25
-    },
-    {
      "n": "Winter Vegan Gloves Red",
      "q": 3,
      "s": 177
     },
     {
-     "n": "Insole Faux Fur White",
+     "n": "Beanie Green",
      "q": 2,
-     "s": 29.86
+     "s": 109.86
     },
     {
      "n": "Medium Boots Caramel",
@@ -5606,29 +5738,34 @@
      "s": 120.53
     },
     {
-     "n": "Beanie Green",
-     "q": 1,
-     "s": 60.86
+     "n": "Winter Vegan Gloves Brown",
+     "q": 2,
+     "s": 118
     },
     {
-     "n": "Winter Vegan Capuche Red",
-     "q": 1,
-     "s": 66.75
+     "n": "Insole Faux Fur White",
+     "q": 2,
+     "s": 29.86
     },
     {
-     "n": "Medium Boots Grey",
-     "q": 1,
-     "s": 217.56
+     "n": "Winter Vegan Gloves Beige",
+     "q": 2,
+     "s": 103.25
     },
     {
      "n": "Winter Vegan Gloves Black",
-     "q": 1,
-     "s": 59
+     "q": 2,
+     "s": 118
     },
     {
      "n": "Winter Vegan Beanie Beige",
      "q": 1,
      "s": 49
+    },
+    {
+     "n": "Medium Boots Grey",
+     "q": 1,
+     "s": 217.56
     }
    ],
    "produkty_rok": [
@@ -5671,8 +5808,8 @@
    "kraje": [
     {
      "n": "Germany",
-     "z": 16,
-     "s": 1596.72
+     "z": 20,
+     "s": 1609.12
     },
     {
      "n": "United States",
@@ -5744,14 +5881,14 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 1136,
-     "totalUsers": 1012,
-     "addToCarts": 32,
-     "checkouts": 26,
-     "ecommercePurchases": 11,
-     "purchaseRevenue": 1586.112862,
-     "googleKoszt": 146.06,
-     "googleKlik": 235
+     "sessions": 1170,
+     "totalUsers": 1041,
+     "addToCarts": 33,
+     "checkouts": 27,
+     "ecommercePurchases": 12,
+     "purchaseRevenue": 1635.112862,
+     "googleKoszt": 147.45,
+     "googleKlik": 238
     },
     "rok": {
      "sessions": 1572,
@@ -5768,7 +5905,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 587,
+      "sesje": 607,
       "koszyki": 12,
       "zakupy": 4,
       "przychod": 664.8
@@ -5789,7 +5926,7 @@
       "przychod": 237.29999999999998
      },
      "teraz": {
-      "sesje": 249,
+      "sesje": 255,
       "koszyki": 11,
       "zakupy": 6,
       "przychod": 742.0628620000001
@@ -5819,7 +5956,7 @@
       "przychod": 158.75
      },
      "teraz": {
-      "sesje": 61,
+      "sesje": 70,
       "koszyki": 5,
       "zakupy": 0,
       "przychod": 0
@@ -5828,7 +5965,7 @@
     {
      "n": "Referral",
      "teraz": {
-      "sesje": 56,
+      "sesje": 57,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5849,7 +5986,7 @@
       "przychod": 29.8
      },
      "teraz": {
-      "sesje": 34,
+      "sesje": 36,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5873,7 +6010,7 @@
     {
      "n": "AI Assistant",
      "teraz": {
-      "sesje": 14,
+      "sesje": 16,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5909,7 +6046,7 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 3,
+      "sesje": 4,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5918,10 +6055,10 @@
     {
      "n": "Paid Search",
      "teraz": {
-      "sesje": 3,
-      "koszyki": 0,
-      "zakupy": 0,
-      "przychod": 0
+      "sesje": 4,
+      "koszyki": 1,
+      "zakupy": 1,
+      "przychod": 49
      },
      "rok": {
       "sesje": 2,
@@ -5967,15 +6104,15 @@
    "nazwa": "Ostatnie 30 dni",
    "od": "2026-11-19",
    "do": "2026-12-18",
-   "teraz": 20861.22,
-   "zam": 158,
+   "teraz": 20873.62,
+   "zam": 162,
    "rok_temu": 12344.29,
    "zam_rok_temu": 85,
    "produkty": [
     {
      "n": "Winter Vegan Gloves Black",
-     "q": 18,
-     "s": 767.05
+     "q": 19,
+     "s": 826.05
     },
     {
      "n": "Short Boots Caramel",
@@ -5988,14 +6125,14 @@
      "s": 182.4
     },
     {
+     "n": "Insole Faux Fur Black",
+     "q": 15,
+     "s": 243.78
+    },
+    {
      "n": "Winter Vegan Gloves Red",
      "q": 14,
      "s": 587.66
-    },
-    {
-     "n": "Insole Faux Fur Black",
-     "q": 14,
-     "s": 223.88
     },
     {
      "n": "Winter Vegan Gloves Blue",
@@ -6008,9 +6145,9 @@
      "s": 139.25
     },
     {
-     "n": "Winter Vegan Gloves Beige",
+     "n": "Winter Vegan Gloves Brown",
      "q": 9,
-     "s": 413.53
+     "s": 374.7
     },
     {
      "n": "Winter Vegan Beanie Black",
@@ -6018,14 +6155,14 @@
      "s": 311.63
     },
     {
-     "n": "Winter Vegan Gloves Brown",
+     "n": "Winter Vegan Gloves Beige",
      "q": 8,
-     "s": 315.7
+     "s": 354.53
     },
     {
      "n": "Short Boots Black",
-     "q": 8,
-     "s": 1147.2
+     "q": 7,
+     "s": 1003.8
     },
     {
      "n": "Insole Faux Fur White",
@@ -6098,8 +6235,8 @@
    "kraje": [
     {
      "n": "Germany",
-     "z": 92,
-     "s": 10793.64
+     "z": 96,
+     "s": 10806.04
     },
     {
      "n": "United States",
@@ -6276,14 +6413,14 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 7762,
-     "totalUsers": 6926,
-     "addToCarts": 343,
-     "checkouts": 273,
-     "ecommercePurchases": 58,
-     "purchaseRevenue": 7424.681061,
-     "googleKoszt": 312.09,
-     "googleKlik": 440
+     "sessions": 7796,
+     "totalUsers": 6950,
+     "addToCarts": 344,
+     "checkouts": 274,
+     "ecommercePurchases": 59,
+     "purchaseRevenue": 7473.681060999999,
+     "googleKoszt": 313.48,
+     "googleKlik": 443
     },
     "rok": {
      "sessions": 7635,
@@ -6291,7 +6428,7 @@
      "addToCarts": 307,
      "checkouts": 167,
      "ecommercePurchases": 66,
-     "purchaseRevenue": 10555.459999999997,
+     "purchaseRevenue": 10555.460000000003,
      "googleKoszt": 219.38,
      "googleKlik": 589
     }
@@ -6300,7 +6437,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 4752,
+      "sesje": 4785,
       "koszyki": 118,
       "zakupy": 22,
       "przychod": 2876.1006130000005
@@ -6309,7 +6446,7 @@
       "sesje": 1320,
       "koszyki": 109,
       "zakupy": 20,
-      "przychod": 3184.65
+      "przychod": 3184.650000000001
      }
     },
     {
@@ -6321,10 +6458,10 @@
       "przychod": 2659.99
      },
      "teraz": {
-      "sesje": 1466,
+      "sesje": 1472,
       "koszyki": 114,
       "zakupy": 21,
-      "przychod": 2682.730448
+      "przychod": 2682.7304480000003
      }
     },
     {
@@ -6345,7 +6482,7 @@
     {
      "n": "Organic Social",
      "teraz": {
-      "sesje": 296,
+      "sesje": 298,
       "koszyki": 5,
       "zakupy": 0,
       "przychod": 0
@@ -6360,7 +6497,7 @@
     {
      "n": "Referral",
      "teraz": {
-      "sesje": 231,
+      "sesje": 232,
       "koszyki": 4,
       "zakupy": 0,
       "przychod": 0
@@ -6378,10 +6515,10 @@
       "sesje": 1827,
       "koszyki": 60,
       "zakupy": 15,
-      "przychod": 2461.1899999999996
+      "przychod": 2461.19
      },
      "teraz": {
-      "sesje": 200,
+      "sesje": 209,
       "koszyki": 23,
       "zakupy": 1,
       "przychod": 70.8
@@ -6405,7 +6542,7 @@
     {
      "n": "AI Assistant",
      "teraz": {
-      "sesje": 108,
+      "sesje": 110,
       "koszyki": 14,
       "zakupy": 4,
       "przychod": 261.40000000000003
@@ -6435,10 +6572,10 @@
     {
      "n": "Paid Search",
      "teraz": {
-      "sesje": 65,
-      "koszyki": 13,
-      "zakupy": 2,
-      "przychod": 310.74
+      "sesje": 66,
+      "koszyki": 14,
+      "zakupy": 3,
+      "przychod": 359.74
      },
      "rok": {
       "sesje": 16,
@@ -6456,7 +6593,7 @@
       "przychod": 342.6
      },
      "teraz": {
-      "sesje": 26,
+      "sesje": 27,
       "koszyki": 6,
       "zakupy": 1,
       "przychod": 318.44
@@ -6499,8 +6636,8 @@
    "nazwa": "Ten miesiąc (grudzień)",
    "od": "2026-12-01",
    "do": "2026-12-18",
-   "teraz": 10235.62,
-   "zam": 61,
+   "teraz": 10248.02,
+   "zam": 65,
    "rok_temu": 4452.59,
    "zam_rok_temu": 36,
    "produkty": [
@@ -6510,29 +6647,24 @@
      "s": 2049.43
     },
     {
+     "n": "Insole Faux Fur Black",
+     "q": 9,
+     "s": 172.14
+    },
+    {
      "n": "Winter Vegan Gloves Red",
      "q": 8,
      "s": 372.12
     },
     {
-     "n": "Insole Faux Fur Black",
-     "q": 8,
-     "s": 152.24
-    },
-    {
      "n": "Winter Vegan Gloves Brown",
-     "q": 6,
-     "s": 250.75
+     "q": 7,
+     "s": 309.75
     },
     {
      "n": "Winter Vegan Gloves Black",
-     "q": 6,
-     "s": 348.1
-    },
-    {
-     "n": "Winter Vegan Gloves Beige",
-     "q": 5,
-     "s": 268.74
+     "q": 7,
+     "s": 407.1
     },
     {
      "n": "Winter Vegan Gloves Blue",
@@ -6540,9 +6672,14 @@
      "s": 194.7
     },
     {
-     "n": "Water Repellent Vegan Spray",
+     "n": "Medium Boots Caramel",
      "q": 4,
-     "s": 66.55
+     "s": 757.58
+    },
+    {
+     "n": "Winter Vegan Gloves Beige",
+     "q": 4,
+     "s": 209.74
     },
     {
      "n": "Slippers Sabbia",
@@ -6550,19 +6687,19 @@
      "s": 916
     },
     {
-     "n": "Medium Boots Caramel",
+     "n": "Water Repellent Vegan Spray",
      "q": 4,
-     "s": 757.58
+     "s": 66.55
+    },
+    {
+     "n": "Beanie Green",
+     "q": 3,
+     "s": 158.86
     },
     {
      "n": "Winter Vegan Gloves Cinnamon",
      "q": 3,
      "s": 88.5
-    },
-    {
-     "n": "Winter Vegan Gloves Navy",
-     "q": 3,
-     "s": 94.4
     }
    ],
    "produkty_rok": [
@@ -6630,8 +6767,8 @@
    "kraje": [
     {
      "n": "Germany",
-     "z": 32,
-     "s": 4808.82
+     "z": 36,
+     "s": 4821.22
     },
     {
      "n": "United States",
@@ -6753,14 +6890,14 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 4848,
-     "totalUsers": 4425,
-     "addToCarts": 116,
-     "checkouts": 91,
-     "ecommercePurchases": 18,
-     "purchaseRevenue": 2886.8888070000003,
-     "googleKoszt": 286.24,
-     "googleKlik": 391
+     "sessions": 4891,
+     "totalUsers": 4453,
+     "addToCarts": 117,
+     "checkouts": 92,
+     "ecommercePurchases": 19,
+     "purchaseRevenue": 2935.8888070000003,
+     "googleKoszt": 287.63,
+     "googleKlik": 394
     },
     "rok": {
      "sessions": 4253,
@@ -6777,7 +6914,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 3205,
+      "sesje": 3237,
       "koszyki": 39,
       "zakupy": 7,
       "przychod": 1316.25
@@ -6786,7 +6923,7 @@
       "sesje": 708,
       "koszyki": 32,
       "zakupy": 8,
-      "przychod": 1246.34
+      "przychod": 1246.3400000000001
      }
     },
     {
@@ -6795,10 +6932,10 @@
       "sesje": 941,
       "koszyki": 24,
       "zakupy": 7,
-      "przychod": 742.1600000000001
+      "przychod": 742.16
      },
      "teraz": {
-      "sesje": 813,
+      "sesje": 819,
       "koszyki": 35,
       "zakupy": 9,
       "przychod": 1072.948807
@@ -6807,7 +6944,7 @@
     {
      "n": "Organic Social",
      "teraz": {
-      "sesje": 230,
+      "sesje": 232,
       "koszyki": 5,
       "zakupy": 0,
       "przychod": 0
@@ -6817,6 +6954,21 @@
       "koszyki": 2,
       "zakupy": 1,
       "przychod": 29.8
+     }
+    },
+    {
+     "n": "Unassigned",
+     "rok": {
+      "sesje": 1035,
+      "koszyki": 26,
+      "zakupy": 7,
+      "przychod": 993.32
+     },
+     "teraz": {
+      "sesje": 147,
+      "koszyki": 15,
+      "zakupy": 0,
+      "przychod": 0
      }
     },
     {
@@ -6835,24 +6987,9 @@
      }
     },
     {
-     "n": "Unassigned",
-     "rok": {
-      "sesje": 1035,
-      "koszyki": 26,
-      "zakupy": 7,
-      "przychod": 993.32
-     },
-     "teraz": {
-      "sesje": 138,
-      "koszyki": 15,
-      "zakupy": 0,
-      "przychod": 0
-     }
-    },
-    {
      "n": "Referral",
      "teraz": {
-      "sesje": 119,
+      "sesje": 120,
       "koszyki": 3,
       "zakupy": 0,
       "przychod": 0
@@ -6882,7 +7019,7 @@
     {
      "n": "AI Assistant",
      "teraz": {
-      "sesje": 56,
+      "sesje": 58,
       "koszyki": 4,
       "zakupy": 0,
       "przychod": 0
@@ -6912,10 +7049,10 @@
     {
      "n": "Paid Search",
      "teraz": {
-      "sesje": 32,
-      "koszyki": 1,
-      "zakupy": 0,
-      "przychod": 0
+      "sesje": 33,
+      "koszyki": 2,
+      "zakupy": 1,
+      "przychod": 49
      },
      "rok": {
       "sesje": 10,
@@ -6933,7 +7070,7 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 18,
+      "sesje": 19,
       "koszyki": 6,
       "zakupy": 1,
       "przychod": 318.44
@@ -7280,7 +7417,7 @@
      "addToCarts": 327,
      "checkouts": 251,
      "ecommercePurchases": 48,
-     "purchaseRevenue": 5366.27922,
+     "purchaseRevenue": 5366.279220000001,
      "googleKoszt": 60.73,
      "googleKlik": 118
     },
@@ -7308,7 +7445,7 @@
       "sesje": 1350,
       "koszyki": 99,
       "zakupy": 20,
-      "przychod": 3347.6900000000005
+      "przychod": 3347.6899999999996
      }
     },
     {
@@ -7317,13 +7454,13 @@
       "sesje": 1507,
       "koszyki": 47,
       "zakupy": 14,
-      "przychod": 2250.2599999999998
+      "przychod": 2250.26
      },
      "teraz": {
       "sesje": 1293,
       "koszyki": 103,
       "zakupy": 16,
-      "przychod": 1999.9386069999998
+      "przychod": 1999.9386070000003
      }
     },
     {
@@ -7332,7 +7469,7 @@
       "sesje": 1591,
       "koszyki": 83,
       "zakupy": 12,
-      "przychod": 2383.35
+      "przychod": 2383.3500000000004
      },
      "teraz": {
       "sesje": 706,
@@ -7407,7 +7544,7 @@
       "sesje": 113,
       "koszyki": 12,
       "zakupy": 4,
-      "przychod": 261.40000000000003
+      "przychod": 261.4
      },
      "rok": {
       "sesje": 0,
@@ -7498,15 +7635,15 @@
    "nazwa": "Sezon (od 1.09)",
    "od": "2026-09-01",
    "do": "2026-12-18",
-   "teraz": 35133.12,
-   "zam": 237,
+   "teraz": 35145.52,
+   "zam": 241,
    "rok_temu": 20112.02,
    "zam_rok_temu": 136,
    "produkty": [
     {
      "n": "Winter Vegan Gloves Black",
-     "q": 23,
-     "s": 1062.05
+     "q": 24,
+     "s": 1121.05
     },
     {
      "n": "Short Boots Caramel",
@@ -7525,8 +7662,8 @@
     },
     {
      "n": "Insole Faux Fur Black",
-     "q": 16,
-     "s": 263.68
+     "q": 17,
+     "s": 283.58
     },
     {
      "n": "Winter Vegan Gloves Blue",
@@ -7539,14 +7676,19 @@
      "s": 505.18
     },
     {
-     "n": "Short Boots Black",
-     "q": 14,
-     "s": 2306.76
-    },
-    {
      "n": "Water Repellent Vegan Spray",
      "q": 14,
      "s": 218.85
+    },
+    {
+     "n": "Short Boots Black",
+     "q": 13,
+     "s": 2163.36
+    },
+    {
+     "n": "Winter Vegan Gloves Brown",
+     "q": 10,
+     "s": 427.8
     },
     {
      "n": "Slippers Black",
@@ -7554,14 +7696,9 @@
      "s": 1822
     },
     {
-     "n": "Winter Vegan Gloves Brown",
-     "q": 9,
-     "s": 368.8
-    },
-    {
-     "n": "Winter Vegan Gloves Beige",
-     "q": 9,
-     "s": 413.53
+     "n": "Slippers Sabbia",
+     "q": 8,
+     "s": 1762.3
     }
    ],
    "produkty_rok": [
@@ -7629,8 +7766,8 @@
    "kraje": [
     {
      "n": "Germany",
-     "z": 132,
-     "s": 18131.09
+     "z": 136,
+     "s": 18143.49
     },
     {
      "n": "Switzerland",
@@ -7832,14 +7969,14 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 24744,
-     "totalUsers": 23078,
-     "addToCarts": 793,
-     "checkouts": 502,
-     "ecommercePurchases": 99,
-     "purchaseRevenue": 17526.416494,
-     "googleKoszt": 501.99,
-     "googleKlik": 728
+     "sessions": 24795,
+     "totalUsers": 23107,
+     "addToCarts": 794,
+     "checkouts": 503,
+     "ecommercePurchases": 100,
+     "purchaseRevenue": 17575.416494,
+     "googleKoszt": 503.38,
+     "googleKlik": 731
     },
     "rok": {
      "sessions": 21070,
@@ -7856,10 +7993,10 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 14069,
+      "sesje": 14087,
       "koszyki": 252,
       "zakupy": 30,
-      "przychod": 5310.130612999999
+      "przychod": 5310.130613
      },
      "rok": {
       "sesje": 3189,
@@ -7874,13 +8011,13 @@
       "sesje": 4045,
       "koszyki": 109,
       "zakupy": 24,
-      "przychod": 3601.999999999999
+      "przychod": 3601.9999999999995
      },
      "teraz": {
-      "sesje": 3587,
+      "sesje": 3591,
       "koszyki": 181,
       "zakupy": 31,
-      "przychod": 4047.268548
+      "przychod": 4047.2685480000005
      }
     },
     {
@@ -7895,7 +8032,7 @@
       "sesje": 2424,
       "koszyki": 88,
       "zakupy": 5,
-      "przychod": 709.1999999999999
+      "przychod": 709.2
      }
     },
     {
@@ -7907,7 +8044,7 @@
       "przychod": 4267.18
      },
      "teraz": {
-      "sesje": 2359,
+      "sesje": 2367,
       "koszyki": 116,
       "zakupy": 15,
       "przychod": 4895.567206000001
@@ -7922,7 +8059,7 @@
       "przychod": 29.8
      },
      "teraz": {
-      "sesje": 897,
+      "sesje": 899,
       "koszyki": 19,
       "zakupy": 1,
       "przychod": 208.2
@@ -7937,7 +8074,7 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 497,
+      "sesje": 498,
       "koszyki": 11,
       "zakupy": 0,
       "przychod": 0
@@ -7961,10 +8098,10 @@
     {
      "n": "Paid Search",
      "teraz": {
-      "sesje": 293,
-      "koszyki": 22,
-      "zakupy": 2,
-      "przychod": 310.74
+      "sesje": 294,
+      "koszyki": 23,
+      "zakupy": 3,
+      "przychod": 359.74
      },
      "rok": {
       "sesje": 74,
@@ -7976,7 +8113,7 @@
     {
      "n": "AI Assistant",
      "teraz": {
-      "sesje": 282,
+      "sesje": 284,
       "koszyki": 18,
       "zakupy": 4,
       "przychod": 261.40000000000003
@@ -8012,7 +8149,7 @@
       "przychod": 549.7
      },
      "teraz": {
-      "sesje": 112,
+      "sesje": 113,
       "koszyki": 18,
       "zakupy": 3,
       "przychod": 600.02
@@ -8063,8 +8200,8 @@
   {
    "miesiac": "2026-12",
    "nazwa": "grudzień",
-   "teraz": 10235.62,
-   "zam": 61,
+   "teraz": 10248.02,
+   "zam": 65,
    "rok_temu": 6983.89,
    "zam_rok_temu": 54
   },
