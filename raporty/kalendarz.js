@@ -12,7 +12,7 @@
     {od:'2026-11-23',url:'tydzien-7b.html',nr:'7b',okres:'Green Week · 23–29 listopada 2026',sprzedaz:'9 029 €',reklama:'752 €',zdanie:'Pełny tydzień Green Week −40 %: 80 zamówień za 9 029 € (rok temu 5 560 €), sobota 28.11 22 zamówienia. Meta 738 € za 7 zakupów, wyłączona 29.11.'},
     {od:'2026-11-30',url:'tydzien-8.html',nr:8,okres:'30 listopada – 6 grudnia 2026',sprzedaz:'4 210 €',reklama:'17 €',zdanie:'16 zamówień za 4 210 € (rok temu 2 326 €). Koniec Green Week, potem 3 083 € w pełnych cenach, w tym 7 par w jednym zamówieniu. Meta wyłączona.'},
     {od:'2026-12-07',url:'tydzien-9.html',nr:9,okres:'7–13 grudnia 2026',sprzedaz:'5 310 €',reklama:'280 €',zdanie:'37 zamówień za 5 310 € (rok temu 1 528 €), ze sklepu 2 937 €. Short Caramel 7 par. Beat Santa −25 % na akcesoria i Vegan Gift Guide; reklama Meta bez zakupu.'},
-    {od:'2026-12-14',url:'tydzien-10.html',nr:10,okres:'14–20 grudnia 2026',sprzedaz:'2 372 €',reklama:'201 €',zdanie:'Koniec Beat Santa i karta podarunkowa last minute: 19 zamówień za 2 372 € (rok temu 448 €), 6 par butów. Grudzień już +49 % względem całego grudnia 2025.'},
+    {od:'2026-12-14',url:'tydzien-10.html',nr:10,okres:'14–20 grudnia 2026',sprzedaz:'2 441 €',reklama:'208 €',zdanie:'Koniec Beat Santa i karta podarunkowa last minute: 20 zamówień za 2 441 € (rok temu 448 €), 6 par butów. Grudzień już +50 % względem całego grudnia 2025.'},
   ];
   var MIES=['Styczeń','Luty','Marzec','Kwiecień','Maj','Czerwiec','Lipiec','Sierpień','Wrzesień','Październik','Listopad','Grudzień'];
   var el=document.getElementById('kalendarz');if(!el)return;
