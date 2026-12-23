@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-23T09:57:43.830Z",
+ "aktualizacja": "2026-12-23T17:16:20.055Z",
  "start": "2026-10-26",
  "zamowienia": [
   {
@@ -4713,6 +4713,16 @@
     "conversion_value": 158.3
    },
    {
+    "nazwa": "Birthday 30.10 Halloween DE",
+    "wyslano": "2026-10-30T07:00:00+00:00",
+    "recipients": 126,
+    "opens_unique": 41,
+    "clicks_unique": 5,
+    "unsubscribes": 2,
+    "conversions": 0,
+    "conversion_value": 0
+   },
+   {
     "nazwa": "Birthday 1.11 final call EN",
     "wyslano": "2026-11-01T07:00:00+00:00",
     "recipients": 190,
@@ -4741,16 +4751,6 @@
     "unsubscribes": 11,
     "conversions": 1,
     "conversion_value": 47.94
-   },
-   {
-    "nazwa": "9.11 VegNews + Caramel DE",
-    "wyslano": "2026-11-09T07:00:00+00:00",
-    "recipients": 121,
-    "opens_unique": 38,
-    "clicks_unique": 0,
-    "unsubscribes": 0,
-    "conversions": 0,
-    "conversion_value": 0
    },
    {
     "nazwa": "16.11 Fresh Finds outlet EN v3",
@@ -4813,6 +4813,16 @@
     "conversion_value": 0
    },
    {
+    "nazwa": "29.11 GW last call EN otwierający",
+    "wyslano": "2026-11-29T17:00:00+00:00",
+    "recipients": 173,
+    "opens_unique": 122,
+    "clicks_unique": 4,
+    "unsubscribes": 1,
+    "conversions": 0,
+    "conversion_value": 0
+   },
+   {
     "nazwa": "10.12 Santa+Gift Guide EN baza v2",
     "wyslano": "2026-12-10T07:00:00+00:00",
     "recipients": 953,
@@ -4829,16 +4839,6 @@
     "opens_unique": 32,
     "clicks_unique": 1,
     "unsubscribes": 1,
-    "conversions": 0,
-    "conversion_value": 0
-   },
-   {
-    "nazwa": "Birthday 30.10 Halloween DE",
-    "wyslano": "2026-10-30T07:00:00+00:00",
-    "recipients": 126,
-    "opens_unique": 41,
-    "clicks_unique": 5,
-    "unsubscribes": 2,
     "conversions": 0,
     "conversion_value": 0
    },
@@ -4863,12 +4863,12 @@
     "conversion_value": 0
    },
    {
-    "nazwa": "29.11 GW last call EN otwierający",
-    "wyslano": "2026-11-29T17:00:00+00:00",
-    "recipients": 173,
-    "opens_unique": 122,
-    "clicks_unique": 4,
-    "unsubscribes": 1,
+    "nazwa": "9.11 VegNews + Caramel DE",
+    "wyslano": "2026-11-09T07:00:00+00:00",
+    "recipients": 121,
+    "opens_unique": 38,
+    "clicks_unique": 0,
+    "unsubscribes": 0,
     "conversions": 0,
     "conversion_value": 0
    },
@@ -4886,7 +4886,7 @@
   "flowy": [
    {
     "nazwa": "Welcome Series",
-    "recipients": 175,
+    "recipients": 176,
     "conversions": 17,
     "conversion_value": 2966.43002
    },
@@ -4904,13 +4904,13 @@
    },
    {
     "nazwa": "Customer Thank You - New vs. Returning",
-    "recipients": 192,
+    "recipients": 194,
     "conversions": 1,
     "conversion_value": 62.1
    },
    {
     "nazwa": "Customer Winback after 1-2 months",
-    "recipients": 74,
+    "recipients": 75,
     "conversions": 0,
     "conversion_value": 0
    },
@@ -5142,7 +5142,7 @@
      "addToCarts": 109,
      "checkouts": 43,
      "ecommercePurchases": 15,
-     "purchaseRevenue": 2522.4762419999997,
+     "purchaseRevenue": 2522.476242,
      "googleKoszt": 13.03,
      "googleKlik": 28
     },
@@ -5152,7 +5152,7 @@
      "addToCarts": 94,
      "checkouts": 43,
      "ecommercePurchases": 9,
-     "purchaseRevenue": 1360.71,
+     "purchaseRevenue": 1360.7099999999998,
      "googleKoszt": 63.63,
      "googleKlik": 150
     }
@@ -5185,7 +5185,7 @@
       "sesje": 374,
       "koszyki": 33,
       "zakupy": 5,
-      "przychod": 683.9900000000001
+      "przychod": 683.99
      }
     },
     {
@@ -5382,14 +5382,14 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 77,
-     "totalUsers": 77,
-     "addToCarts": 0,
-     "checkouts": 0,
+     "sessions": 187,
+     "totalUsers": 186,
+     "addToCarts": 2,
+     "checkouts": 1,
      "ecommercePurchases": 0,
      "purchaseRevenue": 0,
-     "googleKoszt": 1.13,
-     "googleKlik": 3
+     "googleKoszt": 1.28,
+     "googleKlik": 4
     },
     "rok": {
      "sessions": 179,
@@ -5406,7 +5406,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 69,
+      "sesje": 164,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5427,8 +5427,8 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 13,
-      "koszyki": 0,
+      "sesje": 18,
+      "koszyki": 1,
       "zakupy": 0,
       "przychod": 0
      }
@@ -5442,7 +5442,37 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 5,
+      "sesje": 9,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     }
+    },
+    {
+     "n": "Referral",
+     "teraz": {
+      "sesje": 4,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     },
+     "rok": {
+      "sesje": 2,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     }
+    },
+    {
+     "n": "Organic Shopping",
+     "teraz": {
+      "sesje": 2,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     },
+     "rok": {
+      "sesje": 1,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5452,6 +5482,36 @@
      "n": "Paid Search",
      "teraz": {
       "sesje": 2,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     },
+     "rok": {
+      "sesje": 0,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     }
+    },
+    {
+     "n": "Organic Social",
+     "rok": {
+      "sesje": 5,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     },
+     "teraz": {
+      "sesje": 1,
+      "koszyki": 1,
+      "zakupy": 0,
+      "przychod": 0
+     }
+    },
+    {
+     "n": "AI Assistant",
+     "teraz": {
+      "sesje": 1,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5483,51 +5543,6 @@
      "rok": {
       "sesje": 15,
       "koszyki": 1,
-      "zakupy": 0,
-      "przychod": 0
-     },
-     "teraz": {
-      "sesje": 0,
-      "koszyki": 0,
-      "zakupy": 0,
-      "przychod": 0
-     }
-    },
-    {
-     "n": "Organic Social",
-     "rok": {
-      "sesje": 5,
-      "koszyki": 0,
-      "zakupy": 0,
-      "przychod": 0
-     },
-     "teraz": {
-      "sesje": 0,
-      "koszyki": 0,
-      "zakupy": 0,
-      "przychod": 0
-     }
-    },
-    {
-     "n": "Referral",
-     "rok": {
-      "sesje": 2,
-      "koszyki": 0,
-      "zakupy": 0,
-      "przychod": 0
-     },
-     "teraz": {
-      "sesje": 0,
-      "koszyki": 0,
-      "zakupy": 0,
-      "przychod": 0
-     }
-    },
-    {
-     "n": "Organic Shopping",
-     "rok": {
-      "sesje": 1,
-      "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
      },
@@ -5684,14 +5699,14 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 1291,
-     "totalUsers": 1236,
-     "addToCarts": 18,
-     "checkouts": 18,
+     "sessions": 1402,
+     "totalUsers": 1343,
+     "addToCarts": 20,
+     "checkouts": 19,
      "ecommercePurchases": 5,
      "purchaseRevenue": 492.340069,
-     "googleKoszt": 13.62,
-     "googleKlik": 19
+     "googleKoszt": 13.77,
+     "googleKlik": 20
     },
     "rok": {
      "sessions": 1446,
@@ -5708,7 +5723,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 996,
+      "sesje": 1092,
       "koszyki": 3,
       "zakupy": 1,
       "przychod": 59
@@ -5729,10 +5744,10 @@
       "przychod": 180.2
      },
      "teraz": {
-      "sesje": 171,
-      "koszyki": 7,
-      "zakupy": 2,
-      "przychod": 168.16006900000002
+      "sesje": 175,
+      "koszyki": 9,
+      "zakupy": 3,
+      "przychod": 384.340069
      }
     },
     {
@@ -5744,16 +5759,16 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 71,
-      "koszyki": 2,
-      "zakupy": 1,
-      "przychod": 216.18
+      "sesje": 59,
+      "koszyki": 1,
+      "zakupy": 0,
+      "przychod": 0
      }
     },
     {
      "n": "Referral",
      "teraz": {
-      "sesje": 32,
+      "sesje": 36,
       "koszyki": 1,
       "zakupy": 0,
       "przychod": 0
@@ -5774,8 +5789,8 @@
       "przychod": 184.2
      },
      "teraz": {
-      "sesje": 16,
-      "koszyki": 0,
+      "sesje": 17,
+      "koszyki": 1,
       "zakupy": 0,
       "przychod": 0
      }
@@ -5783,7 +5798,7 @@
     {
      "n": "AI Assistant",
      "teraz": {
-      "sesje": 15,
+      "sesje": 16,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5804,7 +5819,7 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 8,
+      "sesje": 10,
       "koszyki": 2,
       "zakupy": 0,
       "przychod": 0
@@ -6216,14 +6231,14 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 7854,
-     "totalUsers": 6904,
-     "addToCarts": 276,
-     "checkouts": 223,
+     "sessions": 7961,
+     "totalUsers": 7013,
+     "addToCarts": 278,
+     "checkouts": 224,
      "ecommercePurchases": 51,
-     "purchaseRevenue": 6582.630448,
-     "googleKoszt": 303.96,
-     "googleKlik": 428
+     "purchaseRevenue": 6582.630448000001,
+     "googleKoszt": 304.11,
+     "googleKlik": 429
     },
     "rok": {
      "sessions": 7246,
@@ -6231,7 +6246,7 @@
      "addToCarts": 269,
      "checkouts": 147,
      "ecommercePurchases": 54,
-     "purchaseRevenue": 8587.65,
+     "purchaseRevenue": 8587.650000000001,
      "googleKoszt": 188.73,
      "googleKlik": 517
     }
@@ -6240,7 +6255,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 5022,
+      "sesje": 5091,
       "koszyki": 80,
       "zakupy": 18,
       "przychod": 2395.07
@@ -6258,20 +6273,20 @@
       "sesje": 1584,
       "koszyki": 49,
       "zakupy": 14,
-      "przychod": 2023.5799999999997
+      "przychod": 2023.58
      },
      "teraz": {
-      "sesje": 1390,
-      "koszyki": 103,
-      "zakupy": 19,
-      "przychod": 2395.930448
+      "sesje": 1394,
+      "koszyki": 105,
+      "zakupy": 20,
+      "przychod": 2612.110448
      }
     },
     {
      "n": "Organic Social",
      "teraz": {
-      "sesje": 287,
-      "koszyki": 5,
+      "sesje": 288,
+      "koszyki": 6,
       "zakupy": 0,
       "przychod": 0
      },
@@ -6303,19 +6318,19 @@
       "sesje": 1698,
       "koszyki": 58,
       "zakupy": 15,
-      "przychod": 2461.1899999999996
+      "przychod": 2461.19
      },
      "teraz": {
-      "sesje": 232,
-      "koszyki": 23,
-      "zakupy": 2,
-      "przychod": 286.98
+      "sesje": 220,
+      "koszyki": 22,
+      "zakupy": 1,
+      "przychod": 70.8
      }
     },
     {
      "n": "Referral",
      "teraz": {
-      "sesje": 203,
+      "sesje": 207,
       "koszyki": 4,
       "zakupy": 0,
       "przychod": 0
@@ -6345,7 +6360,7 @@
     {
      "n": "AI Assistant",
      "teraz": {
-      "sesje": 104,
+      "sesje": 105,
       "koszyki": 10,
       "zakupy": 3,
       "przychod": 214.2
@@ -6396,7 +6411,7 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 30,
+      "sesje": 32,
       "koszyki": 8,
       "zakupy": 1,
       "przychod": 318.44
@@ -6703,14 +6718,14 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 6050,
-     "totalUsers": 5488,
-     "addToCarts": 130,
-     "checkouts": 106,
+     "sessions": 6159,
+     "totalUsers": 5594,
+     "addToCarts": 132,
+     "checkouts": 107,
      "ecommercePurchases": 21,
-     "purchaseRevenue": 3211.068807,
-     "googleKoszt": 292.02,
-     "googleKlik": 404
+     "purchaseRevenue": 3211.0688070000006,
+     "googleKoszt": 292.17,
+     "googleKlik": 405
     },
     "rok": {
      "sessions": 5296,
@@ -6718,7 +6733,7 @@
      "addToCarts": 133,
      "checkouts": 85,
      "ecommercePurchases": 25,
-     "purchaseRevenue": 3371.0200000000004,
+     "purchaseRevenue": 3371.02,
      "googleKoszt": 123.84,
      "googleKlik": 359
     }
@@ -6727,7 +6742,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 4167,
+      "sesje": 4217,
       "koszyki": 42,
       "zakupy": 8,
       "przychod": 1375.25
@@ -6748,17 +6763,17 @@
       "przychod": 742.1600000000001
      },
      "teraz": {
-      "sesje": 950,
-      "koszyki": 39,
-      "zakupy": 9,
-      "przychod": 1072.948807
+      "sesje": 954,
+      "koszyki": 41,
+      "zakupy": 10,
+      "przychod": 1289.128807
      }
     },
     {
      "n": "Organic Social",
      "teraz": {
-      "sesje": 243,
-      "koszyki": 5,
+      "sesje": 244,
+      "koszyki": 6,
       "zakupy": 0,
       "przychod": 0
      },
@@ -6775,13 +6790,13 @@
       "sesje": 1247,
       "koszyki": 27,
       "zakupy": 7,
-      "przychod": 993.3199999999999
+      "przychod": 993.32
      },
      "teraz": {
-      "sesje": 187,
-      "koszyki": 16,
-      "zakupy": 1,
-      "przychod": 216.18
+      "sesje": 175,
+      "koszyki": 15,
+      "zakupy": 0,
+      "przychod": 0
      }
     },
     {
@@ -6802,7 +6817,7 @@
     {
      "n": "Referral",
      "teraz": {
-      "sesje": 139,
+      "sesje": 143,
       "koszyki": 4,
       "zakupy": 0,
       "przychod": 0
@@ -6817,7 +6832,7 @@
     {
      "n": "AI Assistant",
      "teraz": {
-      "sesje": 69,
+      "sesje": 70,
       "koszyki": 4,
       "zakupy": 0,
       "przychod": 0
@@ -6883,7 +6898,7 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 25,
+      "sesje": 27,
       "koszyki": 8,
       "zakupy": 1,
       "przychod": 318.44
@@ -7240,7 +7255,7 @@
      "addToCarts": 319,
      "checkouts": 161,
      "ecommercePurchases": 64,
-     "purchaseRevenue": 10884.45,
+     "purchaseRevenue": 10884.449999999999,
      "googleKoszt": 227.08,
      "googleKlik": 515
     }
@@ -7252,7 +7267,7 @@
       "sesje": 8433,
       "koszyki": 121,
       "zakupy": 17,
-      "przychod": 1822.500613
+      "przychod": 1822.5006130000002
      },
      "rok": {
       "sesje": 1350,
@@ -7267,13 +7282,13 @@
       "sesje": 1507,
       "koszyki": 47,
       "zakupy": 14,
-      "przychod": 2250.2599999999998
+      "przychod": 2250.26
      },
      "teraz": {
       "sesje": 1293,
       "koszyki": 103,
       "zakupy": 16,
-      "przychod": 1999.9386070000003
+      "przychod": 1999.938607
      }
     },
     {
@@ -7327,7 +7342,7 @@
       "sesje": 2213,
       "koszyki": 62,
       "zakupy": 12,
-      "przychod": 2120.5699999999997
+      "przychod": 2120.57
      },
      "teraz": {
       "sesje": 151,
@@ -7357,7 +7372,7 @@
       "sesje": 113,
       "koszyki": 12,
       "zakupy": 4,
-      "przychod": 261.40000000000003
+      "przychod": 261.4
      },
      "rok": {
       "sesje": 0,
@@ -7782,14 +7797,14 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 26100,
-     "totalUsers": 24177,
-     "addToCarts": 807,
-     "checkouts": 517,
+     "sessions": 26340,
+     "totalUsers": 24302,
+     "addToCarts": 809,
+     "checkouts": 518,
      "ecommercePurchases": 102,
      "purchaseRevenue": 17850.596494,
-     "googleKoszt": 507.77,
-     "googleKlik": 741
+     "googleKoszt": 507.92,
+     "googleKlik": 742
     },
     "rok": {
      "sessions": 22031,
@@ -7797,7 +7812,7 @@
      "addToCarts": 648,
      "checkouts": 346,
      "ecommercePurchases": 109,
-     "purchaseRevenue": 17752.770000000004,
+     "purchaseRevenue": 17752.77,
      "googleKoszt": 796.24,
      "googleKlik": 1879
     }
@@ -7806,7 +7821,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 15113,
+      "sesje": 15228,
       "koszyki": 255,
       "zakupy": 31,
       "przychod": 5369.130613
@@ -7827,10 +7842,10 @@
       "przychod": 3602
      },
      "teraz": {
-      "sesje": 3705,
-      "koszyki": 185,
-      "zakupy": 31,
-      "przychod": 4047.268548
+      "sesje": 3726,
+      "koszyki": 187,
+      "zakupy": 32,
+      "przychod": 4263.448548
      }
     },
     {
@@ -7857,10 +7872,10 @@
       "przychod": 4267.18
      },
      "teraz": {
-      "sesje": 2409,
-      "koszyki": 117,
-      "zakupy": 16,
-      "przychod": 5111.747206
+      "sesje": 2397,
+      "koszyki": 116,
+      "zakupy": 15,
+      "przychod": 4895.567206000001
      }
     },
     {
@@ -7872,8 +7887,8 @@
       "przychod": 214
      },
      "teraz": {
-      "sesje": 910,
-      "koszyki": 19,
+      "sesje": 911,
+      "koszyki": 20,
       "zakupy": 1,
       "przychod": 208.2
      }
@@ -7887,7 +7902,7 @@
       "przychod": 0
      },
      "teraz": {
-      "sesje": 517,
+      "sesje": 521,
       "koszyki": 12,
       "zakupy": 0,
       "przychod": 0
@@ -7926,7 +7941,7 @@
     {
      "n": "AI Assistant",
      "teraz": {
-      "sesje": 295,
+      "sesje": 296,
       "koszyki": 18,
       "zakupy": 4,
       "przychod": 261.40000000000003
@@ -7962,7 +7977,7 @@
       "przychod": 549.7
      },
      "teraz": {
-      "sesje": 119,
+      "sesje": 121,
       "koszyki": 20,
       "zakupy": 3,
       "przychod": 600.02
