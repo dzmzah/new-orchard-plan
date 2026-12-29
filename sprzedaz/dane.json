@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-29T01:53:13.976Z",
+ "aktualizacja": "2026-12-29T09:34:06.078Z",
  "start": "2026-11-01",
  "zamowienia": [
   {
@@ -4077,6 +4077,27 @@
    "src": "",
    "ankieta": "",
    "mp": "Avocadostore"
+  },
+  {
+   "id": "13547696423288",
+   "nr": "#1730",
+   "data": "2026-12-29T07:58:33Z",
+   "kwota": 264.82,
+   "zwrot": 0,
+   "anulowane": false,
+   "kraj": "DE",
+   "kody": [],
+   "towary": [
+    "Water Repellent Vegan Spray",
+    "Short Boots Black"
+   ],
+   "zrodlo": "direct",
+   "utm_source": "",
+   "utm_medium": "",
+   "utm_campaign": "",
+   "src": "www.google.com | referral |  |  | ",
+   "ankieta": "",
+   "mp": ""
   }
  ],
  "meta": [
@@ -4445,12 +4466,32 @@
     "conversion_value": 0
    },
    {
+    "nazwa": "Birthday 1.11 final call DE",
+    "wyslano": "2026-11-01T07:00:00+00:00",
+    "recipients": 24,
+    "opens_unique": 10,
+    "clicks_unique": 0,
+    "unsubscribes": 0,
+    "conversions": 0,
+    "conversion_value": 0
+   },
+   {
     "nazwa": "CH 5.11 pop-upy EN",
     "wyslano": "2026-11-05T10:30:00+00:00",
     "recipients": 175,
     "opens_unique": 103,
     "clicks_unique": 4,
     "unsubscribes": 2,
+    "conversions": 0,
+    "conversion_value": 0
+   },
+   {
+    "nazwa": "CH 5.11 pop-upy DE",
+    "wyslano": "2026-11-05T10:30:00+00:00",
+    "recipients": 4,
+    "opens_unique": 3,
+    "clicks_unique": 0,
+    "unsubscribes": 0,
     "conversions": 0,
     "conversion_value": 0
    },
@@ -4535,6 +4576,26 @@
     "conversion_value": 0
    },
    {
+    "nazwa": "29.11 GW last call EN otwierający",
+    "wyslano": "2026-11-29T17:00:00+00:00",
+    "recipients": 173,
+    "opens_unique": 122,
+    "clicks_unique": 4,
+    "unsubscribes": 1,
+    "conversions": 0,
+    "conversion_value": 0
+   },
+   {
+    "nazwa": "29.11 GW last call DE otwierający",
+    "wyslano": "2026-11-29T17:00:00+00:00",
+    "recipients": 18,
+    "opens_unique": 11,
+    "clicks_unique": 1,
+    "unsubscribes": 0,
+    "conversions": 0,
+    "conversion_value": 0
+   },
+   {
     "nazwa": "10.12 Santa+Gift Guide EN baza v2",
     "wyslano": "2026-12-10T07:00:00+00:00",
     "recipients": 953,
@@ -4558,49 +4619,19 @@
     "nazwa": "24.12 Swieta EN+DE (jedna kampania, ZOVU)",
     "wyslano": "2026-12-24T08:00:00+00:00",
     "recipients": 1121,
-    "opens_unique": 386,
+    "opens_unique": 387,
     "clicks_unique": 58,
     "unsubscribes": 8,
     "conversions": 1,
     "conversion_value": 106.54
    },
    {
-    "nazwa": "Birthday 1.11 final call DE",
-    "wyslano": "2026-11-01T07:00:00+00:00",
-    "recipients": 24,
-    "opens_unique": 10,
-    "clicks_unique": 0,
-    "unsubscribes": 0,
-    "conversions": 0,
-    "conversion_value": 0
-   },
-   {
-    "nazwa": "CH 5.11 pop-upy DE",
-    "wyslano": "2026-11-05T10:30:00+00:00",
-    "recipients": 4,
-    "opens_unique": 3,
-    "clicks_unique": 0,
-    "unsubscribes": 0,
-    "conversions": 0,
-    "conversion_value": 0
-   },
-   {
-    "nazwa": "29.11 GW last call EN otwierający",
-    "wyslano": "2026-11-29T17:00:00+00:00",
-    "recipients": 173,
-    "opens_unique": 122,
-    "clicks_unique": 4,
-    "unsubscribes": 1,
-    "conversions": 0,
-    "conversion_value": 0
-   },
-   {
-    "nazwa": "29.11 GW last call DE otwierający",
-    "wyslano": "2026-11-29T17:00:00+00:00",
-    "recipients": 18,
-    "opens_unique": 11,
-    "clicks_unique": 1,
-    "unsubscribes": 0,
+    "nazwa": "29.12 10K followers EN+DE (jedna kampania, ZOVU) SZKIC",
+    "wyslano": "2026-12-29T08:00:00+00:00",
+    "recipients": 1117,
+    "opens_unique": 156,
+    "clicks_unique": 19,
+    "unsubscribes": 3,
     "conversions": 0,
     "conversion_value": 0
    }
@@ -5082,11 +5113,22 @@
    "nazwa": "Dziś",
    "od": "2026-12-29",
    "do": "2026-12-29",
-   "teraz": 0,
-   "zam": 0,
+   "teraz": 264.82,
+   "zam": 1,
    "rok_temu": 863.81,
    "zam_rok_temu": 3,
-   "produkty": [],
+   "produkty": [
+    {
+     "n": "Water Repellent Vegan Spray",
+     "q": 1,
+     "s": 15.92
+    },
+    {
+     "n": "Short Boots Black",
+     "q": 1,
+     "s": 239
+    }
+   ],
    "produkty_rok": [
     {
      "n": "Winter Vegan Capuche Red",
@@ -5124,7 +5166,13 @@
      "s": 194.45
     }
    ],
-   "kraje": [],
+   "kraje": [
+    {
+     "n": "Germany",
+     "z": 1,
+     "s": 264.82
+    }
+   ],
    "kraje_rok": [
     {
      "n": "Austria",
@@ -5144,8 +5192,8 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 28,
-     "totalUsers": 28,
+     "sessions": 213,
+     "totalUsers": 213,
      "addToCarts": 0,
      "checkouts": 0,
      "ecommercePurchases": 0,
@@ -5168,7 +5216,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 27,
+      "sesje": 203,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5189,7 +5237,22 @@
       "przychod": 328.9
      },
      "teraz": {
-      "sesje": 3,
+      "sesje": 18,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     }
+    },
+    {
+     "n": "Organic Search",
+     "rok": {
+      "sesje": 40,
+      "koszyki": 0,
+      "zakupy": 0,
+      "przychod": 0
+     },
+     "teraz": {
+      "sesje": 7,
       "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
@@ -5211,14 +5274,14 @@
      }
     },
     {
-     "n": "Paid Social",
-     "rok": {
-      "sesje": 59,
-      "koszyki": 7,
+     "n": "Paid Search",
+     "teraz": {
+      "sesje": 1,
+      "koszyki": 0,
       "zakupy": 0,
       "przychod": 0
      },
-     "teraz": {
+     "rok": {
       "sesje": 0,
       "koszyki": 0,
       "zakupy": 0,
@@ -5226,10 +5289,10 @@
      }
     },
     {
-     "n": "Organic Search",
+     "n": "Paid Social",
      "rok": {
-      "sesje": 40,
-      "koszyki": 0,
+      "sesje": 59,
+      "koszyki": 7,
       "zakupy": 0,
       "przychod": 0
      },
@@ -5307,11 +5370,16 @@
    "nazwa": "Ostatnie 7 dni",
    "od": "2026-12-23",
    "do": "2026-12-29",
-   "teraz": 257.61,
-   "zam": 4,
+   "teraz": 522.43,
+   "zam": 5,
    "rok_temu": 2005.43,
    "zam_rok_temu": 12,
    "produkty": [
+    {
+     "n": "Water Repellent Vegan Spray",
+     "q": 2,
+     "s": 38.46
+    },
     {
      "n": "Winter Vegan Gloves Blue",
      "q": 1,
@@ -5321,11 +5389,6 @@
      "n": "Winter Vegan Gloves Grey",
      "q": 1,
      "s": 44.72
-    },
-    {
-     "n": "Water Repellent Vegan Spray",
-     "q": 1,
-     "s": 22.54
     },
     {
      "n": "Medium Boots Blue",
@@ -5403,8 +5466,8 @@
    "kraje": [
     {
      "n": "Germany",
-     "z": 1,
-     "s": -380.95
+     "z": 2,
+     "s": -116.13
     },
     {
      "n": "Croatia",
@@ -5466,8 +5529,8 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 2336,
-     "totalUsers": 2302,
+     "sessions": 2522,
+     "totalUsers": 2484,
      "addToCarts": 9,
      "checkouts": 6,
      "ecommercePurchases": 0,
@@ -5481,7 +5544,7 @@
      "addToCarts": 38,
      "checkouts": 18,
      "ecommercePurchases": 9,
-     "purchaseRevenue": 1676.84,
+     "purchaseRevenue": 1676.8400000000001,
      "googleKoszt": 0,
      "googleKlik": 0
     }
@@ -5490,7 +5553,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 2100,
+      "sesje": 2277,
       "koszyki": 2,
       "zakupy": 0,
       "przychod": 0
@@ -5511,7 +5574,7 @@
       "przychod": 445.97
      },
      "teraz": {
-      "sesje": 138,
+      "sesje": 145,
       "koszyki": 4,
       "zakupy": 0,
       "przychod": 0
@@ -5526,7 +5589,7 @@
       "przychod": 509.09999999999997
      },
      "teraz": {
-      "sesje": 71,
+      "sesje": 86,
       "koszyki": 1,
       "zakupy": 0,
       "przychod": 0
@@ -5610,7 +5673,7 @@
     {
      "n": "Paid Search",
      "teraz": {
-      "sesje": 6,
+      "sesje": 7,
       "koszyki": 1,
       "zakupy": 0,
       "przychod": 0
@@ -5674,8 +5737,8 @@
    "nazwa": "Ostatnie 30 dni",
    "od": "2026-11-30",
    "do": "2026-12-29",
-   "teraz": 12109.43,
-   "zam": 82,
+   "teraz": 12374.25,
+   "zam": 83,
    "rok_temu": 7875.75,
    "zam_rok_temu": 59,
    "produkty": [
@@ -5700,14 +5763,14 @@
      "s": 1762.63
     },
     {
+     "n": "Water Repellent Vegan Spray",
+     "q": 7,
+     "s": 116.95
+    },
+    {
      "n": "Winter Vegan Gloves Brown",
      "q": 7,
      "s": 309.75
-    },
-    {
-     "n": "Water Repellent Vegan Spray",
-     "q": 6,
-     "s": 101.03
     },
     {
      "n": "Winter Vegan Gloves Blue",
@@ -5805,8 +5868,8 @@
    "kraje": [
     {
      "n": "Germany",
-     "z": 46,
-     "s": 5811.39
+     "z": 47,
+     "s": 6076.21
     },
     {
      "n": "United States",
@@ -5958,8 +6021,8 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 8467,
-     "totalUsers": 7850,
+     "sessions": 8620,
+     "totalUsers": 8032,
      "addToCarts": 151,
      "checkouts": 116,
      "ecommercePurchases": 23,
@@ -5973,7 +6036,7 @@
      "addToCarts": 192,
      "checkouts": 110,
      "ecommercePurchases": 40,
-     "purchaseRevenue": 6262.5199999999995,
+     "purchaseRevenue": 6262.52,
      "googleKoszt": 129.42,
      "googleKlik": 380
     }
@@ -5982,16 +6045,16 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 6191,
+      "sesje": 6370,
       "koszyki": 49,
       "zakupy": 9,
-      "przychod": 1542.5900000000001
+      "przychod": 1542.59
      },
      "rok": {
       "sesje": 982,
       "koszyki": 38,
       "zakupy": 10,
-      "przychod": 1552.81
+      "przychod": 1552.8100000000002
      }
     },
     {
@@ -6003,7 +6066,7 @@
       "przychod": 1542.6899999999998
      },
      "teraz": {
-      "sesje": 1138,
+      "sesje": 1145,
       "koszyki": 51,
       "zakupy": 11,
       "przychod": 1324.5288070000001
@@ -6033,7 +6096,7 @@
       "przychod": 2105.72
      },
      "teraz": {
-      "sesje": 233,
+      "sesje": 248,
       "koszyki": 16,
       "zakupy": 0,
       "przychod": 0
@@ -6117,7 +6180,7 @@
     {
      "n": "Paid Search",
      "teraz": {
-      "sesje": 45,
+      "sesje": 46,
       "koszyki": 4,
       "zakupy": 1,
       "przychod": 49
@@ -6181,8 +6244,8 @@
    "nazwa": "Ten miesiąc (grudzień)",
    "od": "2026-12-01",
    "do": "2026-12-29",
-   "teraz": 11480.11,
-   "zam": 75,
+   "teraz": 11744.93,
+   "zam": 76,
    "rok_temu": 6306.69,
    "zam_rok_temu": 51,
    "produkty": [
@@ -6192,14 +6255,14 @@
      "s": 172.14
     },
     {
-     "n": "Winter Vegan Gloves Red",
-     "q": 8,
-     "s": 372.12
-    },
-    {
      "n": "Winter Vegan Gloves Black",
      "q": 8,
      "s": 466.1
+    },
+    {
+     "n": "Winter Vegan Gloves Red",
+     "q": 8,
+     "s": 372.12
     },
     {
      "n": "Short Boots Caramel",
@@ -6212,6 +6275,11 @@
      "s": 309.75
     },
     {
+     "n": "Water Repellent Vegan Spray",
+     "q": 6,
+     "s": 105.01
+    },
+    {
      "n": "Winter Vegan Gloves Blue",
      "q": 6,
      "s": 245.8
@@ -6220,11 +6288,6 @@
      "n": "Medium Boots Caramel",
      "q": 5,
      "s": 951.83
-    },
-    {
-     "n": "Water Repellent Vegan Spray",
-     "q": 5,
-     "s": 89.09
     },
     {
      "n": "Winter Vegan Gloves Beige",
@@ -6237,14 +6300,14 @@
      "s": 916
     },
     {
+     "n": "Winter Vegan Gloves Navy",
+     "q": 3,
+     "s": 94.4
+    },
+    {
      "n": "Beanie Green",
      "q": 3,
      "s": 158.86
-    },
-    {
-     "n": "Winter Vegan Gloves Cinnamon",
-     "q": 3,
-     "s": 88.5
     }
    ],
    "produkty_rok": [
@@ -6312,8 +6375,8 @@
    "kraje": [
     {
      "n": "Germany",
-     "z": 42,
-     "s": 5339.07
+     "z": 43,
+     "s": 5603.89
     },
     {
      "n": "United States",
@@ -6455,12 +6518,12 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 8293,
-     "totalUsers": 7701,
+     "sessions": 8457,
+     "totalUsers": 7882,
      "addToCarts": 139,
      "checkouts": 112,
      "ecommercePurchases": 21,
-     "purchaseRevenue": 3211.0688069999997,
+     "purchaseRevenue": 3211.068807,
      "googleKoszt": 295.46,
      "googleKlik": 410
     },
@@ -6470,7 +6533,7 @@
      "addToCarts": 168,
      "checkouts": 100,
      "ecommercePurchases": 33,
-     "purchaseRevenue": 4872.66,
+     "purchaseRevenue": 4872.660000000001,
      "googleKoszt": 123.84,
      "googleKlik": 359
     }
@@ -6479,7 +6542,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 6114,
+      "sesje": 6286,
       "koszyki": 44,
       "zakupy": 8,
       "przychod": 1375.25
@@ -6497,10 +6560,10 @@
       "sesje": 1354,
       "koszyki": 38,
       "zakupy": 10,
-      "przychod": 1188.13
+      "przychod": 1188.1299999999999
      },
      "teraz": {
-      "sesje": 1083,
+      "sesje": 1091,
       "koszyki": 45,
       "zakupy": 10,
       "przychod": 1289.128807
@@ -6530,7 +6593,7 @@
       "przychod": 1502.42
      },
      "teraz": {
-      "sesje": 228,
+      "sesje": 243,
       "koszyki": 15,
       "zakupy": 0,
       "przychod": 0
@@ -6614,7 +6677,7 @@
     {
      "n": "Paid Search",
      "teraz": {
-      "sesje": 44,
+      "sesje": 45,
       "koszyki": 4,
       "zakupy": 1,
       "przychod": 49
@@ -6982,7 +7045,7 @@
      "addToCarts": 327,
      "checkouts": 251,
      "ecommercePurchases": 48,
-     "purchaseRevenue": 5366.279220000001,
+     "purchaseRevenue": 5366.27922,
      "googleKoszt": 60.73,
      "googleKlik": 118
     },
@@ -7019,13 +7082,13 @@
       "sesje": 1507,
       "koszyki": 47,
       "zakupy": 14,
-      "przychod": 2250.26
+      "przychod": 2250.2599999999998
      },
      "teraz": {
       "sesje": 1293,
       "koszyki": 103,
       "zakupy": 16,
-      "przychod": 1999.938607
+      "przychod": 1999.9386070000003
      }
     },
     {
@@ -7200,8 +7263,8 @@
    "nazwa": "Sezon (od 1.09)",
    "od": "2026-09-01",
    "do": "2026-12-29",
-   "teraz": 36377.61,
-   "zam": 251,
+   "teraz": 36642.43,
+   "zam": 252,
    "rok_temu": 21966.12,
    "zam_rok_temu": 151,
    "produkty": [
@@ -7236,19 +7299,19 @@
      "s": 729.03
     },
     {
+     "n": "Water Repellent Vegan Spray",
+     "q": 16,
+     "s": 257.31
+    },
+    {
      "n": "Winter Vegan Beanie Black",
      "q": 15,
      "s": 475.78
     },
     {
-     "n": "Water Repellent Vegan Spray",
-     "q": 15,
-     "s": 241.39
-    },
-    {
      "n": "Short Boots Black",
-     "q": 13,
-     "s": 2354.56
+     "q": 14,
+     "s": 2593.56
     },
     {
      "n": "Slippers Black",
@@ -7331,8 +7394,8 @@
    "kraje": [
     {
      "n": "Germany",
-     "z": 142,
-     "s": 18661.34
+     "z": 143,
+     "s": 18926.16
     },
     {
      "n": "Switzerland",
@@ -7539,12 +7602,12 @@
    ],
    "ga4": {
     "teraz": {
-     "sessions": 28379,
-     "totalUsers": 26508,
+     "sessions": 28533,
+     "totalUsers": 26669,
      "addToCarts": 816,
      "checkouts": 523,
      "ecommercePurchases": 102,
-     "purchaseRevenue": 17850.596494000005,
+     "purchaseRevenue": 17850.596494,
      "googleKoszt": 511.21,
      "googleKlik": 747
     },
@@ -7563,7 +7626,7 @@
     {
      "n": "Direct",
      "teraz": {
-      "sesje": 17119,
+      "sesje": 17290,
       "koszyki": 257,
       "zakupy": 31,
       "przychod": 5369.130613
@@ -7584,7 +7647,7 @@
       "przychod": 4047.9699999999993
      },
      "teraz": {
-      "sesje": 3874,
+      "sesje": 3882,
       "koszyki": 191,
       "zakupy": 32,
       "przychod": 4263.448548
@@ -7599,7 +7662,7 @@
       "przychod": 4776.28
      },
      "teraz": {
-      "sesje": 2449,
+      "sesje": 2464,
       "koszyki": 116,
       "zakupy": 15,
       "przychod": 4895.567206
@@ -7617,7 +7680,7 @@
       "sesje": 2433,
       "koszyki": 88,
       "zakupy": 5,
-      "przychod": 709.2
+      "przychod": 709.1999999999999
      }
     },
     {
@@ -7656,7 +7719,7 @@
       "sesje": 343,
       "koszyki": 64,
       "zakupy": 7,
-      "przychod": 1004.640127
+      "przychod": 1004.6401270000001
      },
      "rok": {
       "sesje": 35,
@@ -7683,7 +7746,7 @@
     {
      "n": "Paid Search",
      "teraz": {
-      "sesje": 305,
+      "sesje": 306,
       "koszyki": 25,
       "zakupy": 3,
       "przychod": 359.74
@@ -7770,8 +7833,8 @@
   {
    "miesiac": "2026-12",
    "nazwa": "grudzień",
-   "teraz": 11480.11,
-   "zam": 75,
+   "teraz": 11744.93,
+   "zam": 76,
    "rok_temu": 6983.89,
    "zam_rok_temu": 54
   },
